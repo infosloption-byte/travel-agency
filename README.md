@@ -4,3 +4,6 @@ React + Vite, React Router, Lucide icons. Run npm install, npm test, npm run dev
 
 ## Phase 2
 Added interactive schematic map, itinerary editor with manual estimates, calendar + ICS export, local multi-service cart, custom quotations with admin offer/accept/decline, driver directory, travel bundles, advanced catalog filtering, navigation language switch (English/German/French/Russian; content remains English), and local homepage/journal CMS. All Phase 1 and 2 data is local demo-only; no live maps, route times, supplier feeds, external AI, real login or payments. No real personal data. Test with npm test; Vercel build runs all unit tests.
+
+### Frontend v0.3.1
+Adaptive primary navigation keeps links on one line and places overflow in More; category and destination rails use symmetric gutters and scroll controls. Hero uses normal document flow and a separate top margin. Expanded localized footer and preview-only About, Help and Privacy pages. No real contact details or backend services are configured.

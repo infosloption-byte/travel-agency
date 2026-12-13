@@ -525,5 +525,71 @@ MY ACCOUNT / CALENDAR|MEIN KONTO / KALENDER|MON COMPTE / CALENDRIER|МОЙ АК�
 TRANSPORT / DRIVER DIRECTORY|TRANSPORT / FAHRERVERZEICHNIS|TRANSPORT / ANNUAIRE DES CHAUFFEURS|ТРАНСПОРТ / КАТАЛОГ ВОДИТЕЛЕЙ
 EXPLORE / TRAVEL BUNDLES|ENTDECKEN / REISEPAKETE|EXPLORER / FORFAITS VOYAGE|ИССЛЕДОВАТЬ / ТУРПАКЕТЫ
 All|Alle|Tout|Все
+Discover Sri Lanka|Sri Lanka entdecken|Découvrir le Sri Lanka|Откройте Шри-Ланку
+Where to stay|Unterkünfte finden|Où séjourner|Где остановиться
+Getting around|Unterwegs auf der Insel|Se déplacer|Передвижение по острову
+Island journeys|Inselreisen|Voyages sur l’île|Путешествия по острову
+Things to do|Aktivitäten und Erlebnisse|Activités et expériences|Чем заняться
+Trip collections|Reisekollektionen|Collections de voyages|Подборки путешествий
+Special offers|Sonderangebote|Offres spéciales|Специальные предложения
+Island journal|Inseljournal|Carnet de l’île|Журнал острова
+Culture & heritage|Kultur und Kulturerbe|Culture et patrimoine|Культура и наследие
+Wildlife adventures|Wildtierabenteuer|Aventures animalières|Приключения в дикой природе
+Airport rides|Flughafentransfers|Trajets aéroport|Трансферы из аэропорта
+Private drivers|Private Fahrer|Chauffeurs privés|Частные водители
+Tea & mountains|Tee und Berge|Thé et montagnes|Чай и горы
+Coastal escapes|Auszeiten an der Küste|Escapades côtières|Отдых на побережье
+Food & local life|Essen und lokales Leben|Cuisine et vie locale|Еда и местная жизнь
+Outdoor activities|Outdoor-Aktivitäten|Activités de plein air|Активный отдых
+More|Mehr|Plus|Ещё
+Scroll left|Nach links scrollen|Défiler à gauche|Прокрутить влево
+Scroll right|Nach rechts scrollen|Défiler à droite|Прокрутить вправо
+YOUR ISLAND, YOUR WAY|IHRE INSEL, IHR WEG|VOTRE ÎLE, À VOTRE FAÇON|ВАШ ОСТРОВ, ВАШ ПУТЬ
+Ready for your next adventure?|Bereit für Ihr nächstes Abenteuer?|Prêt pour votre prochaine aventure ?|Готовы к следующему приключению?
+Discover Sri Lanka at your own pace. Bring places, stays and private travel together in one journey.|Entdecken Sie Sri Lanka in Ihrem eigenen Tempo. Verbinden Sie Reiseziele, Unterkünfte und private Fahrten in einer Reise.|Découvrez le Sri Lanka à votre rythme. Réunissez destinations, hébergements et trajets privés dans un même voyage.|Откройте Шри-Ланку в своём темпе. Объедините места, проживание и частные поездки в одном путешествии.
+Explore Sri Lanka|Sri Lanka erkunden|Explorer le Sri Lanka|Исследуйте Шри-Ланку
+Travel services|Reisedienstleistungen|Services de voyage|Туристические услуги
+Your trip|Ihre Reise|Votre voyage|Ваша поездка
+About us|Über uns|À propos de nous|О нас
+Help center|Hilfezentrum|Centre d’aide|Центр помощи
+Booking information|Buchungsinformationen|Informations de réservation|Информация о бронировании
+Privacy notice|Datenschutzhinweis|Notice de confidentialité|Уведомление о конфиденциальности
+ABOUT US|ÜBER UNS|À PROPOS DE NOUS|О НАС
+A different way to explore Sri Lanka.|Sri Lanka auf eine andere Art entdecken.|Une autre façon d’explorer le Sri Lanka.|Другой способ открыть Шри-Ланку.
+Island Atlas brings destinations, accommodation, transport and experiences together to help travelers create their own Sri Lankan journey.|Island Atlas vereint Reiseziele, Unterkünfte, Transport und Erlebnisse für eine individuelle Reise durch Sri Lanka.|Island Atlas rassemble destinations, hébergements, transports et expériences pour créer votre propre voyage au Sri Lanka.|Island Atlas объединяет направления, жильё, транспорт и впечатления, чтобы путешественники могли создать свой маршрут по Шри-Ланке.
+Designed around you|Auf Sie zugeschnitten|Pensé pour vous|Создано для вас
+Use the itinerary planner to build a route around your interests, dates and budget. Compare sample services and keep your plans in one place.|Planen Sie eine Route nach Interessen, Reisedaten und Budget. Vergleichen Sie Beispieldienste und verwalten Sie Ihre Pläne an einem Ort.|Créez un itinéraire selon vos intérêts, vos dates et votre budget. Comparez les services de démonstration et regroupez vos projets.|Составьте маршрут с учётом интересов, дат и бюджета. Сравните демонстрационные услуги и храните планы в одном месте.
+Local discovery|Lokale Entdeckungen|Découverte locale|Местные открытия
+Explore destinations, learn about regions and discover sample stays, tours and activities.|Entdecken Sie Reiseziele und Regionen sowie Beispielunterkünfte, Touren und Aktivitäten.|Explorez les destinations et régions et découvrez des exemples d’hébergements, circuits et activités.|Исследуйте направления и регионы, знакомьтесь с примерами жилья, туров и занятий.
+Our current stage|Unser aktueller Stand|Notre stade actuel|Текущий этап
+Island Atlas is a frontend preview. Supplier partnerships, secure accounts, payments and live availability are not yet connected.|Island Atlas ist eine Frontend-Vorschau. Anbieterpartnerschaften, sichere Konten, Zahlungen und Echtzeitverfügbarkeit sind noch nicht angebunden.|Island Atlas est un aperçu de l’interface. Partenaires, comptes sécurisés, paiements et disponibilités en temps réel ne sont pas encore connectés.|Island Atlas — демонстрация интерфейса. Партнёры, защищённые аккаунты, платежи и актуальная доступность ещё не подключены.
+TRAVEL SUPPORT|REISEHILFE|ASSISTANCE VOYAGE|ПОДДЕРЖКА ПУТЕШЕСТВЕННИКОВ
+How can we help?|Wie können wir helfen?|Comment pouvons-nous vous aider ?|Чем мы можем помочь?
+Find answers about planning, sample bookings and using the travel platform.|Finden Sie Antworten zur Planung, zu Beispielbuchungen und zur Nutzung der Reiseplattform.|Trouvez des réponses sur la planification, les réservations de démonstration et l’utilisation de la plateforme.|Найдите ответы о планировании, демонстрационных бронированиях и работе платформы.
+How do I plan a trip?|Wie plane ich eine Reise?|Comment planifier un voyage ?|Как спланировать поездку?
+Open the trip planner, choose your preferences, generate an itinerary and save it in the demo account.|Öffnen Sie den Reiseplaner, wählen Sie Ihre Vorlieben, erstellen Sie eine Route und speichern Sie sie im Demokonto.|Ouvrez le planificateur, choisissez vos préférences, générez un itinéraire et enregistrez-le dans le compte de démonstration.|Откройте планировщик, выберите предпочтения, создайте маршрут и сохраните его в демо-аккаунте.
+Can I book several services together?|Kann ich mehrere Leistungen zusammen buchen?|Puis-je réserver plusieurs services ensemble ?|Можно ли забронировать несколько услуг вместе?
+Add stays, vehicles, tours and activities to the cart, then submit a combined demo request or ask for a quotation.|Fügen Sie Unterkünfte, Fahrzeuge, Touren und Aktivitäten zum Warenkorb hinzu und senden Sie eine gemeinsame Demoanfrage oder Angebotsanfrage.|Ajoutez hébergements, véhicules, circuits et activités au panier, puis envoyez une demande de démonstration groupée ou demandez un devis.|Добавьте жильё, транспорт, туры и занятия в корзину, затем отправьте общий демо-запрос или запросите предложение.
+Are prices and availability live?|Sind Preise und Verfügbarkeit aktuell?|Les prix et disponibilités sont-ils en temps réel ?|Актуальны ли цены и наличие мест?
+No. Prices and listings are illustrative. No real reservation, payment or supplier confirmation takes place.|Nein. Preise und Angebote sind Beispiele. Es erfolgen keine echten Reservierungen, Zahlungen oder Anbieterbestätigungen.|Non. Les tarifs et annonces sont illustratifs. Aucune réservation, aucun paiement ni confirmation réelle n’a lieu.|Нет. Цены и предложения приведены для примера. Реального бронирования, оплаты или подтверждения поставщика нет.
+Can I change or cancel a request?|Kann ich eine Anfrage ändern oder stornieren?|Puis-je modifier ou annuler une demande ?|Можно ли изменить или отменить запрос?
+Open booking requests in your demo account. You can cancel a requested or confirmed sample booking.|Öffnen Sie Buchungsanfragen im Demokonto. Sie können eine angefragte oder bestätigte Beispielbuchung stornieren.|Ouvrez les demandes dans votre compte de démonstration. Vous pouvez annuler une réservation d’exemple demandée ou confirmée.|Откройте запросы в демо-аккаунте. Можно отменить запрошенное или подтверждённое демонстрационное бронирование.
+Where can I find my itinerary?|Wo finde ich meine Reiseroute?|Où trouver mon itinéraire ?|Где найти мой маршрут?
+Use My account to find saved itineraries, booking requests, quotations and the trip calendar.|Unter Mein Konto finden Sie gespeicherte Routen, Buchungsanfragen, Angebote und den Reisekalender.|Dans Mon compte, retrouvez itinéraires, demandes de réservation, devis et calendrier de voyage.|В разделе «Мой аккаунт» найдите сохранённые маршруты, запросы бронирования, предложения и календарь поездок.
+How do I contact the travel team?|Wie erreiche ich das Reiseteam?|Comment contacter l’équipe de voyage ?|Как связаться с туристической командой?
+Official contact channels will be published before launch. The preview does not send messages to a travel agent.|Offizielle Kontaktkanäle werden vor dem Start veröffentlicht. Die Vorschau sendet keine Nachrichten an Reiseberater.|Les coordonnées officielles seront publiées avant le lancement. L’aperçu n’envoie pas de messages à un agent de voyage.|Официальные контакты будут опубликованы перед запуском. Демо не отправляет сообщения турагенту.
+PREVIEW PRIVACY|DATENSCHUTZ DER VORSCHAU|CONFIDENTIALITÉ DE L’APERÇU|КОНФИДЕНЦИАЛЬНОСТЬ ДЕМО
+Your data in this preview.|Ihre Daten in dieser Vorschau.|Vos données dans cet aperçu.|Ваши данные в демо-версии.
+This notice describes the current demo, not a final production privacy policy.|Dieser Hinweis beschreibt die aktuelle Demo, keine endgültige Datenschutzerklärung.|Cette notice décrit la démonstration actuelle, et non une politique de confidentialité définitive.|Это уведомление описывает текущее демо, а не окончательную политику конфиденциальности.
+Browser storage|Browserspeicher|Stockage du navigateur|Хранилище браузера
+Demo accounts, saved itineraries, cart, booking requests, language choices and admin edits are stored in this browser. They are not shared with a booking backend.|Demokonten, Routen, Warenkorb, Buchungsanfragen, Sprachauswahl und Admin-Änderungen werden in diesem Browser gespeichert und nicht an ein Buchungsbackend übertragen.|Comptes de démonstration, itinéraires, panier, demandes, langues et modifications administratives sont stockés dans ce navigateur, sans transmission à un serveur de réservation.|Демо-аккаунты, маршруты, корзина, запросы, язык и изменения администратора хранятся в браузере и не передаются серверу бронирования.
+Use sample details only|Nur Beispieldaten verwenden|Utilisez uniquement des données fictives|Используйте только тестовые данные
+Do not enter passport numbers, payment details, passwords or other sensitive personal information.|Geben Sie keine Passnummern, Zahlungsdaten, Passwörter oder anderen sensiblen personenbezogenen Daten ein.|Ne saisissez pas de numéro de passeport, données de paiement, mots de passe ou autres informations sensibles.|Не вводите паспортные данные, платёжные реквизиты, пароли и другие конфиденциальные сведения.
+Reset your demo data|Demodaten zurücksetzen|Réinitialiser vos données de démonstration|Сбросить данные демо
+You can remove demo records through the reset option in Admin → Website settings, or clear this site's browser storage.|Löschen Sie Demodaten über die Reset-Option in Admin → Website-Einstellungen oder leeren Sie den Browserspeicher dieser Website.|Supprimez les données via la réinitialisation dans Admin → Paramètres du site ou effacez le stockage du site dans le navigateur.|Удалите демо-данные через сброс в разделе «Администратор → Настройки сайта» или очистите хранилище сайта в браузере.
+External resources|Externe Ressourcen|Ressources externes|Внешние ресурсы
+The preview may load fonts and photographs from external providers. Their own privacy practices apply.|Die Vorschau kann Schriftarten und Fotos externer Anbieter laden. Deren Datenschutzregeln gelten.|L’aperçu peut charger polices et photographies de fournisseurs externes, soumis à leurs propres pratiques de confidentialité.|Демо может загружать шрифты и фотографии сторонних поставщиков. Применяются их правила конфиденциальности.
+Continue your journey|Setzen Sie Ihre Reise fort|Poursuivez votre voyage|Продолжите путешествие
+Explore the island and plan a journey that suits you.|Entdecken Sie die Insel und planen Sie eine passende Reise.|Explorez l’île et planifiez un voyage qui vous ressemble.|Исследуйте остров и спланируйте путешествие для себя.
 `.trim().split("\n").map(r=>r.split("|"));
 export const dictionaries=Object.fromEntries(["de","fr","ru"].map((l,i)=>[l,Object.fromEntries(rows.map(r=>[r[0],r[i+1]]))]));
