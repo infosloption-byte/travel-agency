@@ -1,0 +1,529 @@
+// English source strings remain stable in storage and route parameters.
+// Localized presentation uses the selected language; names and custom user text are retained.
+export const rows = `
+THE ISLAND IS YOURS TO DISCOVER|ENTDECKEN SIE IHRE INSEL|L’ÎLE S’OFFRE À VOUS|ОТКРОЙТЕ ДЛЯ СЕБЯ ОСТРОВ
+Frontend preview|Frontend-Vorschau|Aperçu de l’interface|Демо интерфейса
+Home|Startseite|Accueil|Главная
+Explore|Entdecken|Explorer|Места
+Destinations|Reiseziele|Destinations|Направления
+Stays|Unterkünfte|Hébergements|Отели
+Hotels|Hotels|Hôtels|Отели
+Transport|Transport|Transport|Транспорт
+Vehicles|Fahrzeuge|Véhicules|Автомобили
+Transfers|Transfers|Transferts|Трансферы
+Tours|Rundreisen|Circuits|Туры
+Multi-day tours|Mehrtägige Touren|Circuits de plusieurs jours|Многодневные туры
+Loris walk|Lori-Wanderung|Balade aux loris|Прогулка с поиском лори
+Travel bundles|Reisepakete|Forfaits voyage|Турпакеты
+Bundles|Pakete|Forfaits|Пакеты
+Tuk-tuk tours|Tuk-Tuk-Touren|Circuits en tuk-tuk|Туры на тук-туке
+Ramayana trail|Ramayana-Route|Circuit du Ramayana|Маршрут Рамаяны
+Experiences|Erlebnisse|Activités|Впечатления
+Deals|Angebote|Offres|Предложения
+All deals|Alle Angebote|Toutes les offres|Все предложения
+Safari|Safari|Safari|Сафари
+Airport pickup|Flughafenabholung|Accueil à l’aéroport|Встреча в аэропорту
+Airport transfer|Flughafentransfer|Transfert aéroport|Трансфер в аэропорт
+City tour|Stadtrundfahrt|Visite de ville|Обзорная экскурсия
+Dining|Kulinarik|Gastronomie|Гастрономия
+Taxi|Taxi|Taxi|Такси
+Activities|Aktivitäten|Activités|Активности
+Map|Karte|Carte|Карта
+Drivers|Fahrer|Chauffeurs|Водители
+Cart|Warenkorb|Panier|Корзина
+My trips|Meine Reisen|Mes voyages|Мои поездки
+My account|Mein Konto|Mon compte|Мой аккаунт
+Plan my trip|Reise planen|Planifier mon voyage|План поездки
+Search|Suchen|Rechercher|Поиск
+Search the island|Die Insel durchsuchen|Rechercher sur l’île|Поиск по острову
+Search all travel services|Alle Reiseleistungen durchsuchen|Rechercher tous les services|Поиск всех туристических услуг
+Discover destinations, hotels, transfers, tours and activities in one place.|Reiseziele, Hotels, Transfers, Touren und Aktivitäten an einem Ort entdecken.|Découvrez destinations, hôtels, transferts, circuits et activités au même endroit.|Находите места, отели, трансферы, туры и развлечения в одном месте.
+All services|Alle Leistungen|Tous les services|Все услуги
+Search by name, destination or interest|Nach Name, Ort oder Interesse suchen|Rechercher par nom, lieu ou intérêt|Поиск по названию, месту или интересам
+Travel categories|Reisekategorien|Catégories de voyage|Категории путешествий
+Popular destinations|Beliebte Reiseziele|Destinations populaires|Популярные направления
+Navigation language|Sprache der Navigation|Langue de navigation|Язык навигации
+Toggle menu|Menü öffnen/schließen|Ouvrir/fermer le menu|Открыть/закрыть меню
+Travel tools|Reisewerkzeuge|Outils de voyage|Инструменты путешествия
+Discover|Entdecken|Découvrir|Открывайте
+Your journey|Ihre Reise|Votre voyage|Ваше путешествие
+Trip planner|Reiseplaner|Planificateur|Планировщик
+Traveler workspace|Reisebereich|Espace voyageur|Кабинет путешественника
+Travel journal|Reisejournal|Carnet de voyage|Журнал путешествий
+Destination map|Reisezielkarte|Carte des destinations|Карта направлений
+Driver directory|Fahrerverzeichnis|Annuaire des chauffeurs|Каталог водителей
+Trip calendar|Reisekalender|Calendrier de voyage|Календарь поездок
+Quotations|Preisangebote|Devis|Запросы цены
+Admin preview|Admin-Vorschau|Aperçu admin|Демо администратора
+Preview notice|Hinweis zur Vorschau|Avis de démonstration|Уведомление о демо
+No real bookings, availability or payments. Please use sample details only.|Keine echten Buchungen, Verfügbarkeiten oder Zahlungen. Bitte nur Beispieldaten verwenden.|Aucune réservation, disponibilité ou transaction réelle. Utilisez uniquement des données fictives.|Нет реальных бронирований, наличия мест или платежей. Используйте только тестовые данные.
+Image credits|Bildnachweise|Crédits photos|Авторы изображений
+Photographs displayed with cropping; see source pages for full author and license information.|Fotos werden zugeschnitten angezeigt; Autoren und Lizenzen auf den Quellseiten.|Photos recadrées ; consultez les sources pour les auteurs et licences.|Фото обрезаны; авторы и лицензии указаны на страницах источников.
+One island. Infinite ways to explore it.|Eine Insel. Unendlich viele Möglichkeiten.|Une île. Mille façons de la découvrir.|Один остров. Бесконечно много открытий.
+A travel platform concept built for international visitors to Sri Lanka.|Eine Reiseplattform für internationale Besucher Sri Lankas.|Un concept de plateforme pour les visiteurs internationaux du Sri Lanka.|Концепция туристической платформы для иностранных гостей Шри-Ланки.
+Concept preview|Konzeptvorschau|Aperçu du concept|Демо концепции
+Made for the curious traveler.|Für neugierige Reisende gemacht.|Conçu pour les voyageurs curieux.|Создано для любознательных путешественников.
+Sri Lanka, your way.|Sri Lanka auf Ihre Art.|Le Sri Lanka à votre façon.|Шри-Ланка по-вашему.
+Sri Lankan landscape|Landschaft Sri Lankas|Paysage sri-lankais|Пейзаж Шри-Ланки
+Sri Lanka landscape|Landschaft Sri Lankas|Paysage sri-lankais|Пейзаж Шри-Ланки
+Illustrative region view|Beispielansicht der Region|Vue illustrative de la région|Иллюстрация региона
+Illustrative region|Beispielregion|Région illustrative|Иллюстрация региона
+Remove saved item|Aus Merkliste entfernen|Retirer des favoris|Удалить из избранного
+Save item|Merken|Ajouter aux favoris|В избранное
+View|Ansehen|Voir|Посмотреть
+Demo offer|Beispielangebot|Offre fictive|Демо-предложение
+Destination guide|Reiseführer|Guide de destination|Путеводитель
+No matching results. Try changing your filters.|Keine Ergebnisse. Ändern Sie die Filter.|Aucun résultat. Modifiez les filtres.|Нет результатов. Измените фильтры.
+One-way ride|Einfache Fahrt|Trajet aller simple|Поездка в одну сторону
+Multi-day driver|Fahrer für mehrere Tage|Chauffeur pour plusieurs jours|Водитель на несколько дней
+Tour packages|Reisepakete|Circuits organisés|Турпакеты
+Pickup location|Abholort|Lieu de prise en charge|Место подачи
+Where to?|Wohin?|Où aller ?|Куда?
+Colombo airport|Flughafen Colombo|Aéroport de Colombo|Аэропорт Коломбо
+Where are you going?|Wohin fahren Sie?|Où allez-vous ?|Куда вы едете?
+Destination|Reiseziel|Destination|Пункт назначения
+Travel date|Reisedatum|Date de voyage|Дата поездки
+Travelers|Reisende|Voyageurs|Путешественники
+THE CEYLON COLLECTION|DIE CEYLON-KOLLEKTION|LA COLLECTION CEYLAN|КОЛЛЕКЦИЯ ЦЕЙЛОНА
+Find your kind of island.|Entdecken Sie Ihre Trauminsel.|Trouvez votre île idéale.|Найдите свой остров мечты.
+Ancient wonders, wild landscapes and golden shores. Design a Sri Lankan journey as unique as you are.|Antike Wunder, wilde Landschaften und goldene Strände. Gestalten Sie Ihre ganz persönliche Sri-Lanka-Reise.|Merveilles anciennes, paysages sauvages et plages dorées. Créez un voyage au Sri Lanka à votre image.|Древние чудеса, дикая природа и золотые берега. Создайте своё уникальное путешествие по Шри-Ланке.
+Create my itinerary|Meine Route erstellen|Créer mon itinéraire|Создать маршрут
+Tea country|Teeland|Pays du thé|Чайный край
+Into the emerald hills.|Mitten ins smaragdgrüne Hochland.|Au cœur des collines émeraude.|В изумрудные холмы.
+Ride through tea country, misty mountains and unforgettable views.|Reisen Sie durch Teegärten, Nebelberge und unvergessliche Landschaften.|Traversez les plantations de thé, les montagnes brumeuses et des paysages inoubliables.|Путешествуйте среди чайных плантаций, туманных гор и незабываемых пейзажей.
+Explore the highlands|Hochland entdecken|Explorer les hautes terres|Исследовать высокогорье
+Follow the golden coast.|Folgen Sie der goldenen Küste.|Suivez la côte dorée.|Вдоль золотого берега.
+Historic streets, warm ocean breezes and days made for slowing down.|Historische Gassen, warme Meeresbrisen und Zeit zum Entschleunigen.|Ruelles historiques, brises marines et journées pour ralentir.|Исторические улочки, тёплый океанский бриз и дни без спешки.
+Discover the coast|Küste entdecken|Découvrir la côte|Открыть побережье
+Take the scenic route.|Nehmen Sie die malerische Route.|Prenez la route panoramique.|Выберите живописный маршрут.
+Make every mile an adventure with a journey designed around you.|Machen Sie jeden Kilometer zum Abenteuer auf einer Reise nach Ihren Wünschen.|Faites de chaque kilomètre une aventure avec un voyage sur mesure.|Превратите каждый километр в приключение с поездкой по вашим желаниям.
+Find your transport|Transport finden|Trouver un transport|Найти транспорт
+Previous slide|Vorheriges Bild|Diapositive précédente|Предыдущий слайд
+Next slide|Nächstes Bild|Diapositive suivante|Следующий слайд
+Pause carousel|Karussell anhalten|Mettre en pause|Приостановить карусель
+Play carousel|Karussell starten|Relancer le carrousel|Запустить карусель
+Show slide|Bild anzeigen|Afficher la diapositive|Показать слайд
+Designed around you|Nach Ihren Wünschen|Pensé pour vous|Создано для вас
+Private island transfers|Private Inseltransfers|Transferts privés sur l’île|Частные трансферы по острову
+Handpicked stay concepts|Ausgewählte Unterkunftskonzepte|Sélection d’hébergements fictifs|Подборка вариантов проживания
+Clear demo pricing|Transparente Beispielpreise|Prix fictifs transparents|Прозрачные демо-цены
+THE ISLAND|DIE INSEL|L’ÎLE|ОСТРОВ
+Somewhere you'll remember.|Ein Ort, den Sie nie vergessen.|Un lieu que vous n’oublierez pas.|Место, которое вы запомните.
+Discover the extraordinary diversity of Sri Lanka.|Entdecken Sie Sri Lankas außergewöhnliche Vielfalt.|Découvrez la diversité extraordinaire du Sri Lanka.|Откройте невероятное разнообразие Шри-Ланки.
+Explore destinations|Reiseziele entdecken|Explorer les destinations|Исследовать направления
+THE GOOD FINDS|DIE BESTEN FUNDE|LES BONS PLANS|ЛУЧШИЕ НАХОДКИ
+More island for less.|Mehr Insel für weniger Geld.|Plus d’île à moindre coût.|Больше острова за меньшие деньги.
+Compare sample offers for your next escape.|Vergleichen Sie Beispielangebote für Ihre nächste Auszeit.|Comparez les offres fictives pour votre prochaine escapade.|Сравните демо-предложения для следующей поездки.
+All offers|Alle Angebote|Toutes les offres|Все предложения
+ATLAS TRIP STUDIO|ATLAS-REISESTUDIO|STUDIO DE VOYAGE ATLAS|СТУДИЯ ПУТЕШЕСТВИЙ ATLAS
+Your adventure.|Ihr Abenteuer.|Votre aventure.|Ваше приключение.
+Not someone else's.|Nicht das von anderen.|Pas celui des autres.|Не чужое.
+Choose your interests, pace and budget. Build a day-by-day itinerary and bring stays, rides and experiences together.|Wählen Sie Interessen, Tempo und Budget. Erstellen Sie eine Tagesroute mit Unterkünften, Fahrten und Erlebnissen.|Choisissez vos intérêts, rythme et budget. Créez un itinéraire quotidien réunissant hébergements, trajets et activités.|Выберите интересы, темп и бюджет. Составьте маршрут по дням, объединив жильё, поездки и развлечения.
+Try itinerary planner|Reiseplaner ausprobieren|Essayer le planificateur|Попробовать планировщик
+Rule-based preview · AI integration planned|Regelbasierte Vorschau · KI geplant|Aperçu à règles · IA prévue|Демо на правилах · ИИ запланирован
+JOURNEYS|REISEN|VOYAGES|ПУТЕШЕСТВИЯ
+Go beyond the expected.|Entdecken Sie mehr als erwartet.|Allez au-delà de l’attendu.|Выйдите за пределы привычного.
+Ready-to-customize multi-day routes.|Anpassbare mehrtägige Routen.|Circuits de plusieurs jours personnalisables.|Настраиваемые многодневные маршруты.
+All tours|Alle Touren|Tous les circuits|Все туры
+ISLAND EXPERIENCES|INSELERLEBNISSE|EXPÉRIENCES INSULAIRES|ВПЕЧАТЛЕНИЯ ОСТРОВА
+Make a little magic.|Erleben Sie kleine Wunder.|Créez un peu de magie.|Добавьте немного волшебства.
+All experiences|Alle Erlebnisse|Toutes les activités|Все развлечения
+TRAVEL NOTES|REISENOTIZEN|NOTES DE VOYAGE|ЗАМЕТКИ О ПУТЕШЕСТВИЯХ
+The island journal.|Das Inseljournal.|Le journal de l’île.|Дневник острова.
+Read the journal|Journal lesen|Lire le journal|Читать журнал
+Explore the island|Die Insel entdecken|Explorer l’île|Исследовать остров
+Find your next unforgettable place.|Finden Sie Ihren nächsten unvergesslichen Ort.|Trouvez votre prochain lieu inoubliable.|Найдите следующее незабываемое место.
+Stay somewhere special|Besonders übernachten|Séjournez dans un lieu unique|Остановитесь в особенном месте
+Compare sample boutique stays, coastal escapes and mountain lodges.|Vergleichen Sie beispielhafte Boutique-Hotels, Küstenunterkünfte und Berglodges.|Comparez les hébergements fictifs de charme, côtiers et montagnards.|Сравните демо-отели, жильё на побережье и горные домики.
+Go your own way|Gehen Sie Ihren eigenen Weg|Suivez votre propre chemin|Идите своим путём
+Find a private transfer or multi-day vehicle for your group.|Finden Sie private Transfers oder Fahrzeuge für mehrere Tage.|Trouvez un transfert privé ou un véhicule pour plusieurs jours.|Найдите частный трансфер или автомобиль на несколько дней.
+Journeys worth taking|Reisen, die sich lohnen|Des voyages qui valent le détour|Путешествия, которые того стоят
+Discover curated multi-day trips and cultural routes.|Entdecken Sie ausgewählte mehrtägige Reisen und Kulturrouten.|Découvrez des circuits de plusieurs jours et des itinéraires culturels.|Откройте подобранные многодневные и культурные маршруты.
+Do more than visit|Mehr als nur besichtigen|Faites plus que visiter|Не просто посетите
+Find little moments that make a big trip.|Finden Sie kleine Momente für eine große Reise.|Trouvez les petits moments d’un grand voyage.|Найдите маленькие моменты большого путешествия.
+Island offers|Inselangebote|Offres de l’île|Предложения острова
+Compare illustrative deals — not live offers.|Vergleichen Sie Beispielangebote, keine Live-Angebote.|Comparez des offres fictives, non disponibles en temps réel.|Сравните демо-предложения, не реальные цены.
+Transfer quote preview|Transferpreis-Vorschau|Aperçu du devis de transfert|Демо расчёта трансфера
+Ride type|Fahrtart|Type de trajet|Тип поездки
+Pickup|Abholung|Prise en charge|Подача
+Drop-off|Zielort|Dépose|Место высадки
+Date|Datum|Date|Дата
+Passengers|Fahrgäste|Passagers|Пассажиры
+Preferred driver|Bevorzugter Fahrer|Chauffeur préféré|Предпочтительный водитель
+Preferred driver (optional)|Bevorzugter Fahrer (optional)|Chauffeur préféré (facultatif)|Предпочтительный водитель (необязательно)
+Any driver|Beliebiger Fahrer|Tout chauffeur|Любой водитель
+Days|Tage|Jours|Дни
+Rates are illustrative, not route quotes. Choose a vehicle to carry your dates, locations and passenger count into the request. One-way and airport requests using day-rate vehicles are subject to a custom quote.|Preise sind Beispiele, keine Streckenangebote. Wählen Sie ein Fahrzeug, um Daten, Orte und Fahrgastzahl zu übernehmen. Einzelfahrten und Flughafenfahrten mit Tagestarif benötigen ein individuelles Angebot.|Tarifs fictifs, pas des devis de trajet. Choisissez un véhicule pour reprendre dates, lieux et passagers. Les trajets simples et aéroport au tarif journalier nécessitent un devis personnalisé.|Цены примерные, не расчёт маршрута. Выберите автомобиль, чтобы перенести даты, места и число пассажиров в запрос. Поездки в одну сторону и в аэропорт по дневному тарифу требуют индивидуального расчёта.
+Indicative vehicle subtotal from|Unverbindlicher Fahrzeugpreis ab|Sous-total indicatif du véhicule à partir de|Примерная стоимость автомобиля от
+before mileage and fees.|vor Kilometerkosten und Gebühren.|hors kilométrage et frais.|без пробега и сборов.
+Recommended|Empfohlen|Recommandé|Рекомендуемые
+Price: low to high|Preis: aufsteigend|Prix croissant|Цена: по возрастанию
+Price: high to low|Preis: absteigend|Prix décroissant|Цена: по убыванию
+Largest savings|Größte Ersparnis|Plus fortes économies|Самая большая экономия
+All|Alle|Tout|Все
+Min USD|Min. USD|Min. USD|Мин. USD
+Max USD|Max. USD|Max. USD|Макс. USD
+Saved only|Nur gemerkte|Favoris uniquement|Только избранное
+Discounted only|Nur reduzierte|Promotions uniquement|Только со скидкой
+Reset filters|Filter zurücksetzen|Réinitialiser les filtres|Сбросить фильтры
+Map view|Kartenansicht|Vue carte|Вид карты
+Airport or hotel|Flughafen oder Hotel|Aéroport ou hôtel|Аэропорт или отель
+Search name, location or activity|Name, Ort oder Aktivität suchen|Rechercher un nom, lieu ou activité|Поиск названия, места или занятия
+Category|Kategorie|Catégorie|Категория
+Maximum price|Höchstpreis|Prix maximum|Максимальная цена
+Sort results|Ergebnisse sortieren|Trier les résultats|Сортировать результаты
+Region|Region|Région|Регион
+results|Ergebnisse|résultats|результатов
+Preview inventory|Beispielangebote|Catalogue fictif|Демо-каталог
+Listing unavailable|Angebot nicht verfügbar|Annonce indisponible|Предложение недоступно
+Explore other places|Andere Orte entdecken|Explorer d’autres lieux|Исследовать другие места
+Sample route|Beispielroute|Itinéraire fictif|Пример маршрута
+Explore at your own pace · routing not verified|In Ihrem Tempo entdecken · Route ungeprüft|Explorez à votre rythme · trajet non vérifié|Исследуйте в своём темпе · маршрут не проверен
+Explore nearby options|Angebote in der Nähe entdecken|Explorer les options à proximité|Варианты поблизости
+Plan your journey|Ihre Reise planen|Planifier votre voyage|Спланировать поездку
+Check-out|Abreise|Départ|Выезд
+Check-in|Anreise|Arrivée|Заезд
+Number of days|Anzahl der Tage|Nombre de jours|Количество дней
+Estimated subtotal|Geschätzte Zwischensumme|Sous-total estimé|Примерная сумма
+Add to trip cart|Zum Reisewarenkorb|Ajouter au panier voyage|Добавить в корзину
+No payment or real reservation.|Keine Zahlung oder echte Buchung.|Aucun paiement ni réservation réelle.|Нет платежа или реального бронирования.
+Saved|Gemerkt|Enregistré|Сохранено
+Save for later|Für später merken|Enregistrer pour plus tard|Сохранить на потом
+Make it yours|Gestalten Sie es selbst|À vous de jouer|Сделайте это своим
+About this|Über dieses|À propos de|Об этом
+destination|Reiseziel|destination|месте
+listing|Angebot|annonce|предложении
+This is a concept listing. Confirm all supplier details, accessibility, opening times and conditions before real travel.|Dies ist ein Beispielangebot. Prüfen Sie Anbieter, Zugänglichkeit, Öffnungszeiten und Bedingungen vor der Reise.|Cette annonce est fictive. Vérifiez fournisseurs, accessibilité, horaires et conditions avant de voyager.|Это демо-предложение. Проверьте поставщика, доступность, часы работы и условия перед поездкой.
+Request demo booking|Beispielbuchung anfragen|Demander une réservation fictive|Запросить демо-бронирование
+Continue with demo account|Mit Demokonto fortfahren|Continuer avec le compte fictif|Продолжить с демо-аккаунтом
+Service added to your cart|Leistung zum Warenkorb hinzugefügt|Service ajouté au panier|Услуга добавлена в корзину
+Demo request saved — no reservation made.|Beispielanfrage gespeichert – keine Buchung.|Demande fictive enregistrée, sans réservation.|Демо-запрос сохранён — бронирования нет.
+Build your perfect island journey.|Gestalten Sie Ihre perfekte Inselreise.|Créez votre voyage idéal sur l’île.|Создайте идеальное путешествие по острову.
+Customize your own itinerary. This preview uses a local rule-based planner; real AI and live search come in the backend phase.|Passen Sie Ihre Route an. Diese Vorschau nutzt lokale Regeln; echte KI und Live-Suche folgen im Backend.|Personnalisez votre itinéraire. Cet aperçu utilise des règles locales ; l’IA et la recherche en direct viendront avec le backend.|Настройте маршрут. Демо использует локальные правила; настоящий ИИ и поиск появятся с серверной частью.
+Your trip preferences|Ihre Reisewünsche|Vos préférences de voyage|Ваши предпочтения
+Arrival date (optional)|Anreisedatum (optional)|Date d’arrivée (facultative)|Дата прибытия (необязательно)
+Trip length|Reisedauer|Durée du voyage|Продолжительность поездки
+Total budget (USD)|Gesamtbudget (USD)|Budget total (USD)|Общий бюджет (USD)
+Interests|Interessen|Centres d’intérêt|Интересы
+Pace|Tempo|Rythme|Темп
+Relaxed|Entspannt|Détendu|Спокойный
+Active|Aktiv|Actif|Активный
+Balanced|Ausgewogen|Équilibré|Сбалансированный
+Generate itinerary|Route erstellen|Générer l’itinéraire|Создать маршрут
+The island is waiting.|Die Insel wartet.|L’île vous attend.|Остров ждёт.
+Choose your preferences to see a personalized sample itinerary, stay ideas, transport and an indicative budget.|Wählen Sie Ihre Wünsche für eine Beispielroute mit Unterkünften, Transport und Budget.|Choisissez vos préférences pour un itinéraire fictif personnalisé, des hébergements, transports et un budget indicatif.|Укажите предпочтения, чтобы увидеть пример маршрута, жильё, транспорт и бюджет.
+YOUR DRAFT JOURNEY|IHR REISEENTWURF|VOTRE PROJET DE VOYAGE|ВАШ ЧЕРНОВИК ПОЕЗДКИ
+days of Sri Lanka|Tage Sri Lanka|jours au Sri Lanka|дней на Шри-Ланке
+days|Tage|jours|дней
+day|Tag|jour|день
+night|Nacht|nuit|ночь
+person|Person|personne|человек
+transfer|Transfer|transfert|трансфер
+travelers|Reisende|voyageurs|путешественников
+services|Leistungen|services|услуг
+Save itinerary|Route speichern|Enregistrer l’itinéraire|Сохранить маршрут
+Priced subtotal exceeds your budget.|Die berechnete Summe übersteigt Ihr Budget.|Le sous-total calculé dépasse votre budget.|Расчётная сумма превышает бюджет.
+Priced subtotal is within your budget.|Die berechnete Summe liegt im Budget.|Le sous-total calculé respecte votre budget.|Расчётная сумма в пределах бюджета.
+Illustrative subtotal only; unpriced stays, meals, fees and actual route times are excluded. Verify availability and routing.|Nur Beispielsumme; nicht bepreiste Unterkünfte, Mahlzeiten, Gebühren und Fahrzeiten fehlen. Verfügbarkeit und Route prüfen.|Sous-total fictif uniquement ; hébergements non chiffrés, repas, frais et temps de trajet exclus. Vérifiez disponibilité et itinéraire.|Только примерная сумма; жильё без цены, питание, сборы и время в пути не включены. Проверьте доступность и маршрут.
+illustrative subtotal|Beispielsumme|sous-total fictif|примерная сумма
+priced subtotal|berechnete Summe|sous-total calculé|расчётная сумма
+Itinerary saved|Route gespeichert|Itinéraire enregistré|Маршрут сохранён
+No active destinations.|Keine aktiven Reiseziele.|Aucune destination active.|Нет активных направлений.
+Arrive & settle in|Ankommen und einrichten|Arrivée et installation|Прибытие и заселение
+Departure preparation|Abreisevorbereitung|Préparation du départ|Подготовка к отъезду
+Explore at your own pace|In Ihrem Tempo entdecken|Explorez à votre rythme|Исследуйте в своём темпе
+Departure day|Abreisetag|Jour du départ|День отъезда
+Stay not priced|Unterkunft ohne Preis|Hébergement non chiffré|Жильё без цены
+Transport not priced|Transport ohne Preis|Transport non chiffré|Транспорт без цены
+island journey|Inselreise|voyage sur l’île|путешествие по острову
+TRAVELER PREVIEW|REISENDENVORSCHAU|APERÇU VOYAGEUR|ДЕМО ПУТЕШЕСТВЕННИКА
+Welcome to your island.|Willkommen auf Ihrer Insel.|Bienvenue sur votre île.|Добро пожаловать на ваш остров.
+Try a sample account. No password or personal data is needed.|Testen Sie ein Demokonto. Kein Passwort oder persönliche Daten nötig.|Essayez un compte fictif, sans mot de passe ni données personnelles.|Попробуйте демо-аккаунт без пароля и личных данных.
+Enter demo account|Demokonto öffnen|Accéder au compte fictif|Войти в демо-аккаунт
+Browser-local sample session, not real authentication.|Lokale Demositzung, keine echte Anmeldung.|Session fictive locale, sans authentification réelle.|Локальная демо-сессия, без реальной авторизации.
+Demo account opened|Demokonto geöffnet|Compte fictif ouvert|Демо-аккаунт открыт
+TRAVELER SPACE|REISEBEREICH|ESPACE VOYAGEUR|КАБИНЕТ ПУТЕШЕСТВЕННИКА
+Demo traveler|Demo-Reisender|Voyageur fictif|Демо-путешественник
+Overview|Übersicht|Vue d’ensemble|Обзор
+My itineraries|Meine Routen|Mes itinéraires|Мои маршруты
+Booking requests|Buchungsanfragen|Demandes de réservation|Запросы бронирования
+Saved places|Gemerkte Orte|Lieux favoris|Избранные места
+Profile|Profil|Profil|Профиль
+Leave demo account|Demokonto verlassen|Quitter le compte fictif|Выйти из демо-аккаунта
+Calendar|Kalender|Calendrier|Календарь
+YOUR ISLAND|IHRE INSEL|VOTRE ÎLE|ВАШ ОСТРОВ
+A little closer to paradise.|Ein Stück näher am Paradies.|Un peu plus près du paradis.|Чуть ближе к раю.
+Your profile|Ihr Profil|Votre profil|Ваш профиль
+Saved itineraries|Gespeicherte Routen|Itinéraires enregistrés|Сохранённые маршруты
+Saved listings|Gemerkte Angebote|Annonces favorites|Избранные предложения
+Start your next adventure.|Beginnen Sie Ihr nächstes Abenteuer.|Commencez votre prochaine aventure.|Начните следующее приключение.
+Build a personalized itinerary and save it to this demo account.|Erstellen Sie eine persönliche Route und speichern Sie sie im Demokonto.|Créez un itinéraire personnalisé et enregistrez-le dans ce compte fictif.|Создайте личный маршрут и сохраните в демо-аккаунте.
+Plan a trip|Reise planen|Planifier un voyage|Спланировать поездку
+View day-by-day plan|Tagesplan ansehen|Voir le programme quotidien|Посмотреть план по дням
+Edit itinerary|Route bearbeiten|Modifier l’itinéraire|Редактировать маршрут
+Remove|Entfernen|Retirer|Удалить
+No saved itineraries.|Keine gespeicherten Routen.|Aucun itinéraire enregistré.|Нет сохранённых маршрутов.
+Create one|Eine erstellen|En créer un|Создать маршрут
+Cancel|Abbrechen|Annuler|Отмена
+No requests yet.|Noch keine Anfragen.|Aucune demande pour l’instant.|Запросов пока нет.
+Explore stays|Unterkünfte entdecken|Explorer les hébergements|Найти жильё
+English · USD · sample profile|Englisch · USD · Beispielprofil|Anglais · USD · profil fictif|Английский · USD · демо-профиль
+Secure profile editing and authentication will be added with the backend.|Sichere Profilbearbeitung und Anmeldung folgen im Backend.|La modification sécurisée du profil et l’authentification viendront avec le backend.|Безопасное редактирование профиля и авторизация появятся с серверной частью.
+Requested|Angefragt|Demandé|Запрошено
+Confirmed|Bestätigt|Confirmé|Подтверждено
+Cancelled|Storniert|Annulé|Отменено
+Declined|Abgelehnt|Refusé|Отклонено
+Accepted|Angenommen|Accepté|Принято
+Offered|Angeboten|Proposé|Предложено
+Demo request cancelled|Beispielanfrage storniert|Demande fictive annulée|Демо-запрос отменён
+Assigned sample driver:|Zugewiesener Beispielfahrer:|Chauffeur fictif attribué :|Назначенный демо-водитель:
+Unavailable|Nicht verfügbar|Indisponible|Недоступно
+estimate|Schätzung|estimation|оценка
+THE ISLAND JOURNAL|DAS INSELJOURNAL|LE JOURNAL DE L’ÎLE|ДНЕВНИК ОСТРОВА
+Notes from Sri Lanka.|Notizen aus Sri Lanka.|Notes du Sri Lanka.|Заметки со Шри-Ланки.
+Off the beaten path.|Abseits der üblichen Wege.|Hors des sentiers battus.|В стороне от привычных маршрутов.
+Return home|Zur Startseite|Retour à l’accueil|На главную
+INDIAN OCEAN|INDISCHER OZEAN|OCÉAN INDIEN|ИНДИЙСКИЙ ОКЕАН
+Illustrative map · not road directions|Schematische Karte · keine Navigation|Carte schématique · pas de navigation|Схематическая карта · не навигация
+Schematic map of Sri Lanka, approximate destination positions|Schematische Karte Sri Lankas mit ungefähren Orten|Carte schématique du Sri Lanka, lieux approximatifs|Схематическая карта Шри-Ланки, примерные места
+Select|Auswählen|Sélectionner|Выбрать
+Zoom in|Vergrößern|Zoom avant|Увеличить
+Zoom out|Verkleinern|Zoom arrière|Уменьшить
+Select a destination|Reiseziel auswählen|Choisir une destination|Выбрать направление
+Find your way around the island.|Finden Sie Ihren Weg über die Insel.|Orientez-vous sur l’île.|Найдите свой путь по острову.
+Discover destinations and nearby sample stays, tours and activities on an interactive schematic map.|Entdecken Sie Reiseziele und Beispielunterkünfte, Touren und Aktivitäten auf einer interaktiven Karte.|Découvrez les destinations et les hébergements, circuits et activités fictifs proches sur une carte interactive.|Откройте направления и ближайшие демо-отели, туры и развлечения на интерактивной схеме.
+Destination type|Reisezieltyp|Type de destination|Тип направления
+No destinations available.|Keine Reiseziele verfügbar.|Aucune destination disponible.|Нет доступных направлений.
+Choose a destination|Reiseziel wählen|Choisissez une destination|Выберите направление
+Select a pin or destination name.|Wählen Sie einen Marker oder Ortsnamen.|Choisissez un repère ou un nom de lieu.|Выберите метку или название места.
+Nearby options|Angebote in der Nähe|Options à proximité|Варианты поблизости
+Open demo account|Demokonto öffnen|Ouvrir le compte fictif|Открыть демо-аккаунт
+Itinerary unavailable|Route nicht verfügbar|Itinéraire indisponible|Маршрут недоступен
+Your trips|Ihre Reisen|Vos voyages|Ваши поездки
+Make this journey yours.|Gestalten Sie Ihre Reise selbst.|Personnalisez votre voyage.|Сделайте путешествие своим.
+Edit, reorder and add days. Costs are manual estimates, not verified quotes.|Bearbeiten, sortieren und ergänzen Sie Tage. Kosten sind manuelle Schätzungen, keine geprüften Angebote.|Modifiez, réordonnez et ajoutez des jours. Les coûts sont des estimations manuelles, non vérifiées.|Редактируйте, меняйте порядок и добавляйте дни. Цены — ручные оценки, не проверенные предложения.
+Trip name|Reisename|Nom du voyage|Название поездки
+Arrival date|Anreisedatum|Date d’arrivée|Дата прибытия
+Budget (USD)|Budget (USD)|Budget (USD)|Бюджет (USD)
+Activity|Aktivität|Activité|Занятие
+Stay|Unterkunft|Hébergement|Проживание
+Estimated cost (USD)|Geschätzte Kosten (USD)|Coût estimé (USD)|Примерная стоимость (USD)
+Add day|Tag hinzufügen|Ajouter un jour|Добавить день
+Journey overview|Reiseübersicht|Vue d’ensemble du voyage|Обзор поездки
+Save changes|Änderungen speichern|Enregistrer les modifications|Сохранить изменения
+Move day up|Tag nach oben|Déplacer le jour vers le haut|Переместить день вверх
+Move day down|Tag nach unten|Déplacer le jour vers le bas|Переместить день вниз
+Remove day|Tag entfernen|Supprimer le jour|Удалить день
+Not selected|Nicht ausgewählt|Non sélectionné|Не выбрано
+Over budget by|Über dem Budget um|Dépassement du budget de|Превышение бюджета на
+Budget remaining (estimated):|Restbudget (geschätzt):|Budget restant (estimé) :|Остаток бюджета (примерно):
+Trip updated|Reise aktualisiert|Voyage mis à jour|Поездка обновлена
+All the little details.|Alle kleinen Details.|Tous les petits détails.|Все мелкие детали.
+Collect stays, private vehicles, tours and activities. All amounts are sample estimates.|Sammeln Sie Unterkünfte, Privatfahrzeuge, Touren und Aktivitäten. Alle Beträge sind Beispielschätzungen.|Rassemblez hébergements, véhicules privés, circuits et activités. Tous les montants sont fictifs.|Объединяйте жильё, частный транспорт, туры и занятия. Все суммы примерные.
+Your cart is empty.|Ihr Warenkorb ist leer.|Votre panier est vide.|Ваша корзина пуста.
+Browse stays|Unterkünfte ansehen|Voir les hébergements|Посмотреть жильё
+or|oder|ou|или
+find transport|Transport finden|trouver un transport|найти транспорт
+Trip estimate|Reisekostenschätzung|Estimation du voyage|Оценка стоимости поездки
+No payment is collected. Actual rates, availability, mileage and supplier fees require verification.|Keine Zahlung. Preise, Verfügbarkeit, Kilometer und Anbietergebühren müssen geprüft werden.|Aucun paiement. Tarifs, disponibilités, kilométrage et frais doivent être vérifiés.|Платёж не взимается. Цены, доступность, пробег и сборы нужно проверить.
+Quotation notes (sample only)|Angebotsnotizen (nur Beispiel)|Notes du devis (fictif)|Примечания к запросу (демо)
+Request all bookings|Alle Buchungen anfragen|Demander toutes les réservations|Запросить все бронирования
+Request custom quotation|Individuelles Angebot anfragen|Demander un devis personnalisé|Запросить индивидуальную цену
+Continue with a demo account to submit. Cart stays in this browser.|Mit Demokonto fortfahren. Der Warenkorb bleibt in diesem Browser.|Continuez avec un compte fictif. Le panier reste dans ce navigateur.|Продолжите с демо-аккаунтом. Корзина сохранится в браузере.
+Unavailable driver|Fahrer nicht verfügbar|Chauffeur indisponible|Водитель недоступен
+Remove from cart|Aus Warenkorb entfernen|Retirer du panier|Удалить из корзины
+E.g. flexible travel dates, child seat|Z. B. flexible Daten, Kindersitz|P. ex. dates flexibles, siège enfant|Например, гибкие даты, детское кресло
+Sample quotation requested|Beispielangebot angefragt|Devis fictif demandé|Демо-запрос цены создан
+Demo booking requests created|Beispielbuchungsanfragen erstellt|Demandes fictives créées|Демо-запросы бронирования созданы
+Accept quote|Angebot annehmen|Accepter le devis|Принять предложение
+Decline|Ablehnen|Refuser|Отклонить
+Cancel request|Anfrage stornieren|Annuler la demande|Отменить запрос
+Open your cart|Warenkorb öffnen|Ouvrir le panier|Открыть корзину
+Review a sample offer and convert it into demo booking requests.|Prüfen Sie ein Beispielangebot und erstellen Sie daraus Buchungsanfragen.|Examinez une offre fictive et convertissez-la en demandes de réservation.|Просмотрите демо-предложение и преобразуйте в запросы бронирования.
+Your travel quotations.|Ihre Reiseangebote.|Vos devis de voyage.|Ваши предложения по поездке.
+No quotations yet.|Noch keine Angebote.|Aucun devis pour l’instant.|Предложений пока нет.
+service quotation|Leistungsangebot|devis de services|предложение по услугам
+Original estimate|Ursprüngliche Schätzung|Estimation initiale|Начальная оценка
+Offered total:|Angebotssumme:|Total proposé :|Предложенная сумма:
+expires|gültig bis|expire le|действует до
+Quote expired or a listing is unavailable.|Angebot abgelaufen oder Leistung nicht verfügbar.|Devis expiré ou annonce indisponible.|Срок предложения истёк или услуга недоступна.
+Quote accepted; sample booking requests created.|Angebot angenommen; Beispielanfragen erstellt.|Devis accepté ; demandes fictives créées.|Предложение принято; демо-запросы созданы.
+Your island, day by day.|Ihre Insel, Tag für Tag.|Votre île, jour après jour.|Ваш остров, день за днём.
+Scheduled itinerary days and booking requests in one calendar. Undated trips need an arrival date.|Geplante Reisetage und Buchungsanfragen in einem Kalender. Reisen ohne Datum benötigen ein Anreisedatum.|Jours d’itinéraire et demandes de réservation dans un calendrier. Les voyages sans date nécessitent une arrivée.|Дни маршрута и запросы бронирования в одном календаре. Для поездок без даты укажите прибытие.
+Export ICS|ICS exportieren|Exporter ICS|Экспорт ICS
+Events this month|Termine in diesem Monat|Événements du mois|События в этом месяце
+Set date for|Datum festlegen für|Définir la date pour|Указать дату для
+Previous month|Vorheriger Monat|Mois précédent|Предыдущий месяц
+Next month|Nächster Monat|Mois suivant|Следующий месяц
+Sun|So|Dim|Вс
+Mon|Mo|Lun|Пн
+Tue|Di|Mar|Вт
+Wed|Mi|Mer|Ср
+Thu|Do|Jeu|Чт
+Fri|Fr|Ven|Пт
+Sat|Sa|Sam|Сб
+Itinerary|Reiseroute|Itinéraire|Маршрут
+Meet your island companions.|Lernen Sie Ihre Inselbegleiter kennen.|Rencontrez vos compagnons de voyage.|Познакомьтесь со спутниками по острову.
+Sample driver profiles for private journeys. No real driver availability or credentials are represented.|Beispielfahrer für private Reisen. Keine echte Verfügbarkeit oder Qualifikationen dargestellt.|Profils fictifs de chauffeurs privés. Aucune disponibilité ni qualification réelle.|Демо-профили водителей. Реальная доступность и квалификация не указаны.
+Demo profile|Beispielprofil|Profil fictif|Демо-профиль
+View profile|Profil ansehen|Voir le profil|Посмотреть профиль
+No matching drivers.|Keine passenden Fahrer.|Aucun chauffeur correspondant.|Нет подходящих водителей.
+Driver language|Sprache des Fahrers|Langue du chauffeur|Язык водителя
+Vehicle type|Fahrzeugtyp|Type de véhicule|Тип автомобиля
+Sample private driver profile for islandwide trips.|Beispielprofil für private Inselfahrten.|Profil fictif pour les trajets sur l’île.|Демо-профиль частного водителя по острову.
+Sample driver A|Beispielfahrer A|Chauffeur fictif A|Демо-водитель A
+Sample driver B|Beispielfahrer B|Chauffeur fictif B|Демо-водитель B
+Available|Verfügbar|Disponible|Доступно
+English, Sinhala|Englisch, Singhalesisch|Anglais, singhalais|Английский, сингальский
+English|Englisch|Anglais|Английский
+Sinhala|Singhalesisch|Singhalais|Сингальский
+Languages:|Sprachen:|Langues :|Языки:
+Driver unavailable|Fahrer nicht verfügbar|Chauffeur indisponible|Водитель недоступен
+All drivers|Alle Fahrer|Tous les chauffeurs|Все водители
+Private driver profile preview|Vorschau eines Privatfahrerprofils|Aperçu d’un chauffeur privé|Демо-профиль частного водителя
+SAMPLE DRIVER|BEISPIELFAHRER|CHAUFFEUR FICTIF|ДЕМО-ВОДИТЕЛЬ
+Demo only. Driver assignment is not guaranteed.|Nur Demo. Fahrerzuweisung nicht garantiert.|Démo uniquement. Attribution non garantie.|Только демо. Назначение не гарантируется.
+Find a vehicle with this driver preference|Fahrzeug mit diesem Fahrerwunsch finden|Trouver un véhicule avec ce chauffeur préféré|Найти автомобиль с этим водителем
+Good things travel together.|Gutes reist zusammen.|Les bonnes choses voyagent ensemble.|Хорошие вещи путешествуют вместе.
+Combine multiple services in one trip. Bundle prices are illustrative and depend on your dates.|Kombinieren Sie Leistungen. Paketpreise sind Beispiele und hängen von Ihren Daten ab.|Combinez plusieurs services. Les prix des forfaits sont fictifs et dépendent des dates.|Объединяйте услуги. Цены пакетов примерные и зависят от дат.
+Travel bundle|Reisepaket|Forfait voyage|Турпакет
+Customize bundle|Paket anpassen|Personnaliser le forfait|Настроить пакет
+Bundle unavailable|Paket nicht verfügbar|Forfait indisponible|Пакет недоступен
+All bundles|Alle Pakete|Tous les forfaits|Все пакеты
+Each included service uses the same start date in this preview. Customize dates on individual listing pages for more complex journeys.|Alle Leistungen nutzen dasselbe Startdatum. Ändern Sie Daten einzeln für komplexere Reisen.|Tous les services utilisent la même date de début. Personnalisez les dates sur les annonces pour les voyages complexes.|Все услуги используют одну дату начала. Настраивайте даты отдельных услуг для сложных поездок.
+Start date|Startdatum|Date de début|Дата начала
+Stay nights / vehicle days|Übernachtungen / Fahrzeugtage|Nuits / jours de véhicule|Ночи / дни аренды
+Add bundle to cart|Paket zum Warenkorb|Ajouter le forfait au panier|Добавить пакет в корзину
+Bundle added to cart|Paket zum Warenkorb hinzugefügt|Forfait ajouté au panier|Пакет добавлен в корзину
+Unavailable listing|Nicht verfügbares Angebot|Annonce indisponible|Недоступное предложение
+Culture & coast|Kultur und Küste|Culture et côte|Культура и побережье
+Heritage walks, a boutique stay and a private driver.|Kulturspaziergänge, Boutique-Unterkunft und Privatfahrer.|Balades culturelles, hébergement de charme et chauffeur privé.|Культурные прогулки, бутик-отель и частный водитель.
+Hill country escape|Auszeit im Hochland|Escapade dans les montagnes|Отдых в горах
+Mountain stay, tea estate experience and private transport.|Bergunterkunft, Teeplantagenerlebnis und Privattransport.|Séjour en montagne, plantation de thé et transport privé.|Горное жильё, чайная плантация и частный транспорт.
+Listing no longer available.|Angebot nicht mehr verfügbar.|Annonce non disponible.|Предложение больше недоступно.
+Invalid traveler count.|Ungültige Personenzahl.|Nombre de voyageurs invalide.|Недопустимое число путешественников.
+Select a valid future travel date.|Wählen Sie ein gültiges Reisedatum.|Sélectionnez une date de voyage valide.|Выберите допустимую дату поездки.
+Check-out must follow check-in (maximum 365 nights).|Abreise nach Anreise (maximal 365 Nächte).|Le départ doit suivre l’arrivée (365 nuits maximum).|Выезд должен быть после заезда (до 365 ночей).
+Enter pickup and drop-off.|Abhol- und Zielort eingeben.|Indiquez prise en charge et dépose.|Укажите места подачи и высадки.
+Choose 1–21 days.|Wählen Sie 1–21 Tage.|Choisissez 1 à 21 jours.|Выберите 1–21 день.
+Dismiss|Schließen|Fermer|Закрыть
+Heritage|Kulturerbe|Patrimoine|Наследие
+Nature|Natur|Nature|Природа
+Coast|Küste|Côte|Побережье
+Wildlife|Tierwelt|Faune|Дикая природа
+City|Stadt|Ville|Город
+Culture|Kultur|Culture|Культура
+Adventure|Abenteuer|Aventure|Приключения
+Boutique|Boutique|Charme|Бутик
+Premium|Premium|Premium|Премиум
+Budget|Budget|Économique|Бюджет
+Islandwide|Inselweit|Toute l’île|По всему острову
+Sedan|Limousine|Berline|Седан
+Van|Kleinbus|Minibus|Микроавтобус
+Ancient rock citadel, forest trails and sunrise views.|Antike Felsenfestung, Waldwege und Sonnenaufgänge.|Ancienne citadelle rocheuse, sentiers forestiers et lever du soleil.|Древняя скальная крепость, лесные тропы и виды на рассвет.
+Mountain trails, tea slopes and the Nine Arch Bridge.|Bergpfade, Teehänge und die Neunbogenbrücke.|Sentiers montagneux, plantations de thé et pont aux neuf arches.|Горные тропы, чайные склоны и Девятиарочный мост.
+Ramparts, ocean breezes and old-town lanes.|Festungsmauern, Meeresbrisen und Altstadtgassen.|Remparts, brises marines et ruelles anciennes.|Крепостные стены, морской бриз и старинные улочки.
+Tea country, cool air and rolling green hills.|Teeland, kühle Luft und sanfte grüne Hügel.|Pays du thé, air frais et collines verdoyantes.|Чайный край, прохладный воздух и зелёные холмы.
+Lakeside walks, sacred sites and cultural heritage.|Spaziergänge am See, heilige Stätten und Kulturerbe.|Balades au lac, sites sacrés et patrimoine culturel.|Прогулки у озера, святыни и культурное наследие.
+Sunset shores and quiet coastal mornings.|Sonnenuntergänge am Strand und ruhige Küstenmorgen.|Couchers de soleil et matins paisibles sur la côte.|Закаты на берегу и тихие прибрежные утра.
+Explore the landscapes of the dry zone on a guided safari.|Entdecken Sie die Trockenzone auf einer geführten Safari.|Explorez les paysages de la zone sèche en safari guidé.|Исследуйте сухую зону на сафари с гидом.
+A gentle arrival near the international airport.|Ein entspannter Start nahe dem internationalen Flughafen.|Une arrivée paisible près de l’aéroport international.|Спокойное начало поездки рядом с международным аэропортом.
+East coast beaches and ocean adventures.|Ostküstenstrände und Meeresabenteuer.|Plages de la côte est et aventures marines.|Пляжи восточного побережья и морские приключения.
+Markets, galleries and modern island life.|Märkte, Galerien und modernes Inselleben.|Marchés, galeries et vie insulaire moderne.|Рынки, галереи и современная жизнь острова.
+Highland gardens and Ceylon tea.|Hochlandgärten und Ceylon-Tee.|Jardins d’altitude et thé de Ceylan.|Горные сады и цейлонский чай.
+River escapes and long sandy beaches.|Flussausflüge und lange Sandstrände.|Escapades fluviales et longues plages de sable.|Речные прогулки и длинные песчаные пляжи.
+Rock View Retreat (demo)|Felsenblick-Retreat (Demo)|Retraite vue sur le rocher (démo)|Отель с видом на скалу (демо)
+A peaceful base near the cultural triangle. Illustrative stay.|Ruhige Basis am Kulturdreieck. Beispielunterkunft.|Base paisible près du triangle culturel. Hébergement fictif.|Тихая база у культурного треугольника. Демо-жильё.
+Hill Country Hideaway (demo)|Hochland-Refugium (Demo)|Refuge des montagnes (démo)|Горное убежище (демо)
+A relaxed mountain escape. Illustrative stay.|Entspannte Bergpause. Beispielunterkunft.|Escapade tranquille en montagne. Hébergement fictif.|Спокойный отдых в горах. Демо-жильё.
+Fort House (demo)|Festungshaus (Demo)|Maison du fort (démo)|Дом у форта (демо)
+An atmospheric coastal base. Illustrative stay.|Atmosphärischer Küstenstützpunkt. Beispielunterkunft.|Base côtière pleine de charme. Hébergement fictif.|Атмосферное жильё на побережье. Демо.
+Tea Valley Lodge (demo)|Tee-Tal-Lodge (Demo)|Lodge de la vallée du thé (démo)|Домик в чайной долине (демо)
+Simple rooms in the highlands. Illustrative stay.|Einfache Zimmer im Hochland. Beispielunterkunft.|Chambres simples en altitude. Hébergement fictif.|Простые комнаты в горах. Демо-жильё.
+Lake Garden Stay (demo)|Seegarten-Unterkunft (Demo)|Séjour au jardin du lac (démo)|Жильё у озера (демо)
+An easy base for a cultural visit.|Praktische Basis für einen Kulturbesuch.|Base pratique pour une visite culturelle.|Удобная база для культурной поездки.
+Comfort sedan|Komfortlimousine|Berline confort|Комфортный седан
+Family MPV|Familienvan|Monospace familial|Семейный минивэн
+Private van|Privater Kleinbus|Minibus privé|Частный микроавтобус
+Premium SUV|Premium-SUV|SUV premium|Премиальный внедорожник
+Up to 3 passengers · air-conditioned · private driver|Bis 3 Fahrgäste · Klimaanlage · Privatfahrer|Jusqu’à 3 passagers · climatisation · chauffeur privé|До 3 пассажиров · кондиционер · частный водитель
+Up to 5 passengers · luggage space|Bis 5 Fahrgäste · Gepäckraum|Jusqu’à 5 passagers · espace bagages|До 5 пассажиров · место для багажа
+Up to 9 passengers · group journeys|Bis 9 Fahrgäste · Gruppenreisen|Jusqu’à 9 passagers · voyages en groupe|До 9 пассажиров · групповые поездки
+Up to 3 passengers · airport meet and greet|Bis 3 Fahrgäste · Empfang am Flughafen|Jusqu’à 3 passagers · accueil à l’aéroport|До 3 пассажиров · встреча в аэропорту
+Up to 3 passengers · premium comfort|Bis 3 Fahrgäste · Premiumkomfort|Jusqu’à 3 passagers · confort premium|До 3 пассажиров · премиум-комфорт
+The island essentials|Die Inselhighlights|Les incontournables de l’île|Главное на острове
+Tea trails & slow living|Teepfade und Entschleunigung|Routes du thé et douceur de vivre|Чайные тропы и неспешная жизнь
+Coast to countryside|Von der Küste aufs Land|De la côte à la campagne|С побережья в сельскую местность
+Wild Sri Lanka|Wildes Sri Lanka|Sri Lanka sauvage|Дикая Шри-Ланка
+Sacred island trail|Heiliger Inselpfad|Circuit sacré de l’île|Священный маршрут острова
+5 days · Ramayana-inspired cultural journey|5 Tage · Kulturreise inspiriert vom Ramayana|5 jours · voyage culturel inspiré du Ramayana|5 дней · культурное путешествие по мотивам Рамаяны
+Sunrise at Pidurangala|Sonnenaufgang am Pidurangala|Lever du soleil à Pidurangala|Рассвет на Пидурангале
+A guided early morning walk.|Geführter Spaziergang am frühen Morgen.|Balade guidée tôt le matin.|Утренняя прогулка с гидом.
+Tea estate experience|Teeplantagen-Erlebnis|Expérience en plantation de thé|Посещение чайной плантации
+Discover the craft behind Ceylon tea.|Entdecken Sie die Kunst des Ceylon-Tees.|Découvrez le savoir-faire du thé de Ceylan.|Откройте искусство производства цейлонского чая.
+Galle heritage walk|Kulturspaziergang in Galle|Balade historique à Galle|Историческая прогулка по Галле
+Explore fort lanes and maritime history.|Entdecken Sie Festungsgassen und Seefahrtsgeschichte.|Explorez les ruelles du fort et l’histoire maritime.|Исследуйте улицы форта и морскую историю.
+Yala safari|Yala-Safari|Safari à Yala|Сафари в Яле
+A sample guided jeep safari.|Beispiel einer geführten Jeep-Safari.|Exemple de safari guidé en jeep.|Пример сафари на джипе с гидом.
+Surf lesson|Surfkurs|Cours de surf|Урок сёрфинга
+A beginner-friendly coastal experience.|Ein Küstenerlebnis für Anfänger.|Une expérience côtière pour débutants.|Прибрежное занятие для начинающих.
+Ella guided hike|Geführte Wanderung in Ella|Randonnée guidée à Ella|Поход с гидом в Элле
+A scenic hillside walking experience.|Malerischer Spaziergang am Berghang.|Balade panoramique à flanc de colline.|Живописная прогулка по склону.
+Colombo food & city walk|Kulinarischer Stadtspaziergang Colombo|Balade gourmande à Colombo|Гастрономическая прогулка по Коломбо
+Sample street food and city heritage.|Streetfood und Stadtkultur entdecken.|Goûtez la cuisine de rue et le patrimoine urbain.|Попробуйте уличную еду и познакомьтесь с наследием города.
+Nocturnal nature walk|Nächtliche Naturwanderung|Balade nocturne dans la nature|Ночная прогулка на природе
+A responsible guided nature walk; sightings not guaranteed.|Verantwortungsvolle geführte Naturwanderung; Sichtungen nicht garantiert.|Balade guidée responsable ; observations non garanties.|Ответственная прогулка с гидом; встречи с животными не гарантируются.
+Loris night walk (demo)|Nächtliche Lori-Wanderung (Demo)|Balade nocturne aux loris (démo)|Ночная прогулка с поиском лори (демо)
+A guided nocturnal wildlife walk; loris sightings are not guaranteed.|Geführte nächtliche Tierbeobachtung; Lori-Sichtungen nicht garantiert.|Balade nocturne guidée ; observation de loris non garantie.|Ночная прогулка с гидом; встреча с лори не гарантируется.
+Tuk-tuk city tour (demo)|Tuk-Tuk-Stadtrundfahrt (Demo)|Visite de ville en tuk-tuk (démo)|Городской тур на тук-туке (демо)
+A sample city tour by tuk-tuk, with local stops.|Beispiel-Stadtrundfahrt im Tuk-Tuk mit lokalen Stopps.|Exemple de visite en tuk-tuk avec arrêts locaux.|Пример городской экскурсии на тук-туке с остановками.
+Quiet southern bays and beach walks.|Ruhige südliche Buchten und Strandspaziergänge.|Baies tranquilles du sud et balades sur la plage.|Тихие южные бухты и прогулки по пляжу.
+A coastal base for exploring the south.|Küstenbasis zur Erkundung des Südens.|Base côtière pour explorer le sud.|Прибрежная база для изучения юга.
+A small coastal town with a scenic bay.|Kleiner Küstenort mit malerischer Bucht.|Petite ville côtière avec une baie pittoresque.|Небольшой прибрежный городок с живописной бухтой.
+Your first week on the island|Ihre erste Woche auf der Insel|Votre première semaine sur l’île|Ваша первая неделя на острове
+Start with a few slower days, then choose heritage, highlands and coast. Leave room for road journeys and weather changes.|Beginnen Sie mit ruhigen Tagen, dann Kultur, Hochland und Küste. Planen Sie Zeit für Fahrten und Wetterwechsel ein.|Commencez tranquillement, puis choisissez patrimoine, montagnes et côte. Prévoyez du temps pour les trajets et la météo.|Начните неспешно, затем выберите наследие, горы и побережье. Оставьте время на дороги и перемены погоды.
+A slower way through tea country|Entspannt durchs Teeland|Au rythme du pays du thé|Неспешно по чайному краю
+Make time for estate visits, small towns and train journeys. Check schedules and transport before departure.|Nehmen Sie sich Zeit für Plantagen, kleine Orte und Zugfahrten. Prüfen Sie Fahrpläne und Transport vor Abfahrt.|Prenez le temps de visiter plantations, petites villes et trains. Vérifiez horaires et transports avant le départ.|Выделите время на плантации, городки и поездки на поезде. Проверьте расписания и транспорт.
+A guide to the southern coast|Reiseführer zur Südküste|Guide de la côte sud|Путеводитель по южному побережью
+Explore historic streets and coastal towns. Confirm seasonal sea conditions before swimming or water activities.|Entdecken Sie historische Gassen und Küstenorte. Prüfen Sie die Meeresbedingungen vor dem Baden oder Wassersport.|Explorez les rues historiques et villes côtières. Vérifiez les conditions maritimes avant baignade ou activités nautiques.|Исследуйте исторические улицы и прибрежные города. Проверьте сезонные условия моря перед купанием или водными занятиями.
+MY TRIPS|MEINE REISEN|MES VOYAGES|МОИ ПОЕЗДКИ
+MY ACCOUNT|MEIN KONTO|MON COMPTE|МОЙ АККАУНТ
+YOUR JOURNEY|IHRE REISE|VOTRE VOYAGE|ВАШЕ ПУТЕШЕСТВИЕ
+DRIVER DIRECTORY|FAHRERVERZEICHNIS|ANNUAIRE DES CHAUFFEURS|КАТАЛОГ ВОДИТЕЛЕЙ
+TRAVEL BUNDLES|REISEPAKETE|FORFAITS VOYAGE|ТУРПАКЕТЫ
+EDIT|BEARBEITEN|MODIFIER|РЕДАКТИРОВАТЬ
+TRAVEL BUNDLE|REISEPAKET|FORFAIT VOYAGE|ТУРПАКЕТ
+Main navigation|Hauptnavigation|Navigation principale|Главное меню
+Show slide|Folie anzeigen|Afficher la diapositive|Показать слайд
+THE CEYLON COLLECTION ·|DIE CEYLON-KOLLEKTION ·|LA COLLECTION CEYLAN ·|КОЛЛЕКЦИЯ ЦЕЙЛОНА ·
+Trip length ·|Reisedauer ·|Durée du voyage ·|Продолжительность ·
+EXPLORE /|ENTDECKEN /|EXPLORER /|ИССЛЕДОВАТЬ /
+YOUR ISLAND /|IHRE INSEL /|VOTRE ÎLE /|ВАШ ОСТРОВ /
+← All|← Alle|← Tous|← Все
+Preferred driver:|Bevorzugter Fahrer:|Chauffeur préféré :|Предпочтительный водитель:
+· expires|· gültig bis|· expire le|· действует до
+7 days · heritage, hills and the southern coast|7 Tage · Kulturerbe, Berge und Südküste|7 jours · patrimoine, collines et côte sud|7 дней · наследие, горы и южное побережье
+4 days · tea gardens and mountain mornings|4 Tage · Teegärten und Bergmorgen|4 jours · plantations de thé et matins en montagne|4 дня · чайные сады и горные утра
+6 days · southern coastline and highlands|6 Tage · Südküste und Hochland|6 jours · côte sud et hautes terres|6 дней · южное побережье и высокогорье
+8 days · wildlife, heritage and coast|8 Tage · Tierwelt, Kulturerbe und Küste|8 jours · faune, patrimoine et côte|8 дней · дикая природа, наследие и побережье
+Nine Arch Bridge|Neunbogenbrücke|Pont aux neuf arches|Девятиарочный мост
+Quote|Angebot|Devis|Предложение
+Quotes|Angebote|Devis|Предложения
+Bookings|Buchungen|Réservations|Бронирования
+Trips|Reisen|Voyages|Поездки
+Offer total (USD)|Angebotssumme (USD)|Total proposé (USD)|Сумма предложения (USD)
+Valid until|Gültig bis|Valable jusqu’au|Действительно до
+Offer note|Angebotshinweis|Note du devis|Примечание к предложению
+Send demo offer|Beispielangebot senden|Envoyer l’offre fictive|Отправить демо-предложение
+Decline request|Anfrage ablehnen|Refuser la demande|Отклонить запрос
+Demo quote sent|Beispielangebot gesendet|Devis fictif envoyé|Демо-предложение отправлено
+EXPLORE / MAP|ENTDECKEN / KARTE|EXPLORER / CARTE|ИССЛЕДОВАТЬ / КАРТА
+MY TRIPS / EDIT|MEINE REISEN / BEARBEITEN|MES VOYAGES / MODIFIER|МОИ ПОЕЗДКИ / РЕДАКТИРОВАТЬ
+YOUR JOURNEY / CART|IHRE REISE / WARENKORB|VOTRE VOYAGE / PANIER|ВАША ПОЕЗДКА / КОРЗИНА
+MY ACCOUNT / QUOTES|MEIN KONTO / ANGEBOTE|MON COMPTE / DEVIS|МОЙ АККАУНТ / ПРЕДЛОЖЕНИЯ
+MY ACCOUNT / CALENDAR|MEIN KONTO / KALENDER|MON COMPTE / CALENDRIER|МОЙ АККАУНТ / КАЛЕНДАРЬ
+TRANSPORT / DRIVER DIRECTORY|TRANSPORT / FAHRERVERZEICHNIS|TRANSPORT / ANNUAIRE DES CHAUFFEURS|ТРАНСПОРТ / КАТАЛОГ ВОДИТЕЛЕЙ
+EXPLORE / TRAVEL BUNDLES|ENTDECKEN / REISEPAKETE|EXPLORER / FORFAITS VOYAGE|ИССЛЕДОВАТЬ / ТУРПАКЕТЫ
+All|Alle|Tout|Все
+`.trim().split("\n").map(r=>r.split("|"));
+export const dictionaries=Object.fromEntries(["de","fr","ru"].map((l,i)=>[l,Object.fromEntries(rows.map(r=>[r[0],r[i+1]]))]));
