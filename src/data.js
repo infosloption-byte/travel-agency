@@ -1,3 +1,4 @@
+import {destinationTours} from "./destination-data.js";
 import {newInventory} from "./navigation-data.js";
 const commons=(name)=>"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(name)+"?width=1400";
 export const photos={sigiriya:commons("Sigiriya lion rock aerial (29448590113).jpg"),ella:commons("Nine arch Sri Lanka.jpg"),tea:commons("Tea plantation in Sri Lanka.jpg"),galle:commons("Lighthouse Galle, Sri Lanka.jpg")};
@@ -40,6 +41,6 @@ item("e5","experiences","Surf lesson","Mirissa","Adventure",30,"person","","A be
 item("e6","experiences","Ella guided hike","Ella","Adventure",25,"person","ella","A scenic hillside walking experience."),
 item("e7","experiences","Colombo food & city walk","Colombo","Dining",35,"person","","Sample street food and city heritage."),
 item("e8","experiences","Nocturnal nature walk","Sigiriya","Wildlife",35,"person","","A responsible guided nature walk; sightings not guaranteed.")
- ,...newInventory];
+ ,...newInventory,...destinationTours];
 export const articles=[{title:"Your first week on the island",body:"Start with a few slower days, then choose heritage, highlands and coast. Leave room for road journeys and weather changes.",photo:"sigiriya"},{title:"A slower way through tea country",body:"Make time for estate visits, small towns and train journeys. Check schedules and transport before departure.",photo:"tea"},{title:"A guide to the southern coast",body:"Explore historic streets and coastal towns. Confirm seasonal sea conditions before swimming or water activities.",photo:"galle"}];
 export const seedDrivers=[{id:"p1",name:"Sample driver A",vehicle:"Sedan",languages:"English, Sinhala",status:"Available"},{id:"p2",name:"Sample driver B",vehicle:"Van",languages:"English, Sinhala",status:"Available"}];

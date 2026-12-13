@@ -591,5 +591,64 @@ External resources|Externe Ressourcen|Ressources externes|Внешние рес�
 The preview may load fonts and photographs from external providers. Their own privacy practices apply.|Die Vorschau kann Schriftarten und Fotos externer Anbieter laden. Deren Datenschutzregeln gelten.|L’aperçu peut charger polices et photographies de fournisseurs externes, soumis à leurs propres pratiques de confidentialité.|Демо может загружать шрифты и фотографии сторонних поставщиков. Применяются их правила конфиденциальности.
 Continue your journey|Setzen Sie Ihre Reise fort|Poursuivez votre voyage|Продолжите путешествие
 Explore the island and plan a journey that suits you.|Entdecken Sie die Insel und planen Sie eine passende Reise.|Explorez l’île et planifiez un voyage qui vous ressemble.|Исследуйте остров и спланируйте путешествие для себя.
+Places to visit|Sehenswürdigkeiten|Lieux à visiter|Места для посещения
+Tours & packages|Touren und Pakete|Circuits et forfaits|Туры и пакеты
+News & travel updates|Nachrichten und Reisehinweise|Actualités et informations voyage|Новости и туристические обновления
+DESTINATION GUIDE|REISEZIELFÜHRER|GUIDE DE DESTINATION|ПУТЕВОДИТЕЛЬ
+History & significance|Geschichte und Bedeutung|Histoire et importance|История и значение
+What to do here|Aktivitäten vor Ort|Que faire ici|Чем заняться здесь
+Read destination source|Quelle zum Reiseziel lesen|Consulter la source|Читать источник о направлении
+Plan your visit|Besuch planen|Planifier votre visite|Спланировать посещение
+Distance reference point|Entfernungsbezugspunkt|Point de référence des distances|Точка отсчёта расстояний
+Travel tips|Reisetipps|Conseils de voyage|Советы путешественникам
+EXPLORE NEARBY|UMGEBUNG ENTDECKEN|EXPLORER LES ENVIRONS|ИССЛЕДУЙТЕ ОКРЕСТНОСТИ
+Build your own route by selecting attractions and adding them to your itinerary.|Erstellen Sie Ihre eigene Route, indem Sie Sehenswürdigkeiten zu Ihrem Reiseplan hinzufügen.|Créez votre propre parcours en ajoutant des attractions à votre itinéraire.|Создайте собственный маршрут, добавляя достопримечательности в план поездки.
+Attraction category|Art der Sehenswürdigkeit|Catégorie d’attraction|Категория достопримечательности
+Nearest first|Nächste zuerst|Plus proches d’abord|Сначала ближайшие
+Name A–Z|Name A–Z|Nom A–Z|По названию
+Straight-line distance|Luftlinie|Distance à vol d’oiseau|Расстояние по прямой
+Add to itinerary|Zur Reiseroute hinzufügen|Ajouter à l’itinéraire|Добавить в маршрут
+Road directions|Wegbeschreibung|Itinéraire routier|Маршрут по дороге
+Attraction locations|Lage der Sehenswürdigkeiten|Emplacement des attractions|Расположение достопримечательностей
+Approximate location diagram · not a road map|Ungefähre Lageskizze · keine Straßenkarte|Schéma approximatif · pas une carte routière|Приблизительная схема · не дорожная карта
+Map points are approximate. Check the actual location before departure.|Kartenpunkte sind ungefähr. Prüfen Sie den tatsächlichen Ort vor der Abfahrt.|Les points sont approximatifs. Vérifiez le lieu réel avant le départ.|Точки приблизительны. Проверьте фактическое местоположение перед поездкой.
+Attraction information is not available yet.|Informationen zu Sehenswürdigkeiten fehlen noch.|Les informations sur les attractions ne sont pas encore disponibles.|Информация о достопримечательностях пока отсутствует.
+No dedicated activity listings yet. Explore the attractions above or request a customized trip.|Noch keine speziellen Aktivitäten. Entdecken Sie die Sehenswürdigkeiten oder fragen Sie eine individuelle Reise an.|Pas encore d’activités dédiées. Explorez les attractions ou demandez un voyage personnalisé.|Пока нет отдельных предложений. Изучите достопримечательности или запросите индивидуальную поездку.
+Sample day tours and longer journeys that include this destination.|Beispiel-Tagestouren und längere Reisen mit diesem Reiseziel.|Exemples de circuits d’une journée et de voyages incluant cette destination.|Примеры однодневных туров и длительных поездок с этим направлением.
+Related travel bundles|Passende Reisepakete|Forfaits associés|Связанные турпакеты
+Destination deals|Angebote zum Reiseziel|Offres de la destination|Предложения направления
+No dedicated discounted offers currently in the demo catalog.|Derzeit keine speziellen Rabattangebote im Demokatalog.|Aucune offre promotionnelle dédiée dans le catalogue fictif.|В демо-каталоге пока нет специальных скидок.
+No sample accommodation listings for this destination yet.|Noch keine Beispielunterkünfte für dieses Reiseziel.|Pas encore d’hébergements fictifs pour cette destination.|Пока нет демо-предложений жилья для этого направления.
+Browse all stays|Alle Unterkünfte ansehen|Voir tous les hébergements|Посмотреть всё жильё
+Private driver and transfer options for reaching this destination. Prices are illustrative, not route quotes.|Private Fahrer und Transfers zum Reiseziel. Preise sind Beispiele, keine Streckenangebote.|Chauffeurs privés et transferts vers cette destination. Tarifs fictifs, pas des devis routiers.|Частные водители и трансферы до направления. Цены примерные, не расчёт маршрута.
+Private driver|Privatfahrer|Chauffeur privé|Частный водитель
+Live destination news is not connected yet. Follow these official sources for current notices and check conditions before travel.|Live-Nachrichten sind noch nicht angebunden. Nutzen Sie die offiziellen Quellen und prüfen Sie Bedingungen vor der Reise.|Les actualités en direct ne sont pas connectées. Consultez les sources officielles et vérifiez les conditions avant le voyage.|Лента новостей пока не подключена. Следите за официальными источниками и проверяйте условия перед поездкой.
+Read source|Quelle lesen|Lire la source|Читать источник
+Search destination news|Nachrichten zum Reiseziel suchen|Rechercher les actualités locales|Поиск новостей направления
+More places to explore|Weitere Reiseziele|Autres lieux à explorer|Другие места для изучения
+Open your demo account to add this place to an itinerary.|Öffnen Sie Ihr Demokonto, um diesen Ort hinzuzufügen.|Ouvrez votre compte fictif pour ajouter ce lieu à un itinéraire.|Откройте демо-аккаунт, чтобы добавить место в маршрут.
+Choose itinerary|Reiseroute wählen|Choisir un itinéraire|Выберите маршрут
+Create a new itinerary|Neue Reiseroute erstellen|Créer un nouvel itinéraire|Создать новый маршрут
+Choose day|Tag auswählen|Choisir un jour|Выберите день
+Add a new day|Neuen Tag hinzufügen|Ajouter un jour|Добавить новый день
+Attractions added manually are not priced. Verify travel times, access and fees.|Manuell hinzugefügte Sehenswürdigkeiten sind nicht bepreist. Prüfen Sie Fahrzeiten, Zugang und Gebühren.|Les attractions ajoutées manuellement ne sont pas chiffrées. Vérifiez les trajets, accès et frais.|Добавленные вручную места не оценены. Проверьте время в пути, доступ и сборы.
+Place added to your itinerary|Ort zur Route hinzugefügt|Lieu ajouté à votre itinéraire|Место добавлено в маршрут
+This place is already in your itinerary.|Dieser Ort ist bereits in Ihrer Route.|Ce lieu est déjà dans votre itinéraire.|Это место уже в маршруте.
+Select an itinerary.|Wählen Sie eine Route.|Choisissez un itinéraire.|Выберите маршрут.
+Select a valid itinerary day.|Wählen Sie einen gültigen Reisetag.|Choisissez un jour valide.|Выберите допустимый день маршрута.
+Choose a day in this destination or add a new day.|Wählen Sie einen Tag am Ziel oder fügen Sie einen Tag hinzu.|Choisissez un jour dans cette destination ou ajoutez-en un.|Выберите день в этом направлении или добавьте новый.
+This itinerary already has 21 days.|Diese Route hat bereits 21 Tage.|Cet itinéraire compte déjà 21 jours.|В этом маршруте уже 21 день.
+A customizable sample day tour around the destination; pricing and inclusions require confirmation.|Anpassbare Beispiel-Tagestour am Reiseziel; Preise und Leistungen müssen bestätigt werden.|Exemple de circuit personnalisable ; tarif et prestations à confirmer.|Настраиваемый пример однодневного тура; цена и услуги требуют подтверждения.
+discovery tour (demo)|Entdeckungstour (Demo)|circuit découverte (démo)|ознакомительный тур (демо)
+discovery itinerary|Entdeckungsroute|itinéraire découverte|ознакомительный маршрут
+Beach|Strand|Plage|Пляж
+Southern Province|Südprovinz|Province du Sud|Южная провинция
+Western Province|Westprovinz|Province de l’Ouest|Западная провинция
+Central Province|Zentralprovinz|Province du Centre|Центральная провинция
+Eastern Province|Ostprovinz|Province de l’Est|Восточная провинция
+Uva Province|Uva-Provinz|Province d’Uva|Провинция Ува
+Detailed editorial information is not yet available for this destination.|Ausführliche Informationen fehlen noch.|Les informations détaillées ne sont pas encore disponibles.|Подробная информация пока недоступна.
+Explore available services and create your own itinerary.|Entdecken Sie Leistungen und erstellen Sie Ihre Route.|Explorez les services et créez votre itinéraire.|Изучите услуги и создайте свой маршрут.
+Check official information before travel.|Prüfen Sie offizielle Informationen vor der Reise.|Vérifiez les informations officielles avant le voyage.|Проверьте официальную информацию перед поездкой.
 `.trim().split("\n").map(r=>r.split("|"));
 export const dictionaries=Object.fromEntries(["de","fr","ru"].map((l,i)=>[l,Object.fromEntries(rows.map(r=>[r[0],r[i+1]]))]));

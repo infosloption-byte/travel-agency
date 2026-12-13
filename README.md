@@ -7,3 +7,6 @@ Added interactive schematic map, itinerary editor with manual estimates, calenda
 
 ### Frontend v0.3.1
 Adaptive primary navigation keeps links on one line and places overflow in More; category and destination rails use symmetric gutters and scroll controls. Hero uses normal document flow and a separate top margin. Expanded localized footer and preview-only About, Help and Privacy pages. No real contact details or backend services are configured.
+
+### Destination guides (v0.4.0)
+15 editorial destination guides and 48 approximate attraction points. Direct routes /destination/:slug; legacy destination listing links remain supported. Distance is calculated as straight-line, not road routing. Demo tours are synthetic. Admin can edit guide content, attractions and manually sourced news. Current official notices and external news search links are provided; no live news feed. Editorial descriptions are English until additional translations are supplied. All edits and itinerary additions are local demo data.
