@@ -10,3 +10,6 @@ Adaptive primary navigation keeps links on one line and places overflow in More;
 
 ### Destination guides (v0.4.0)
 15 editorial destination guides and 48 approximate attraction points. Direct routes /destination/:slug; legacy destination listing links remain supported. Distance is calculated as straight-line, not road routing. Demo tours are synthetic. Admin can edit guide content, attractions and manually sourced news. Current official notices and external news search links are provided; no live news feed. Editorial descriptions are English until additional translations are supplied. All edits and itinerary additions are local demo data.
+
+### Detailed guides & marketplace detail v0.5.0
+Expanded original editorial content for all 15 destinations, additional Galle and other attractions, individual attraction routes, visit guidance, source links and a credited Galle photo gallery. Supplier detail sections describe sample room assumptions, vehicle capacity, rate exclusions, tour inclusions to confirm and activity considerations. No invented supplier amenities or confirmed operating hours. Existing local edits retained; new editorial fields editable in destination CMS. New English editorial content and UI labels are translation-ready; full translations are not yet supplied. No live weather, road routing or news feed.

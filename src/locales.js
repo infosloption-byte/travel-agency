@@ -650,5 +650,56 @@ Uva Province|Uva-Provinz|Province d’Uva|Провинция Ува
 Detailed editorial information is not yet available for this destination.|Ausführliche Informationen fehlen noch.|Les informations détaillées ne sont pas encore disponibles.|Подробная информация пока недоступна.
 Explore available services and create your own itinerary.|Entdecken Sie Leistungen und erstellen Sie Ihre Route.|Explorez les services et créez votre itinéraire.|Изучите услуги и создайте свой маршрут.
 Check official information before travel.|Prüfen Sie offizielle Informationen vor der Reise.|Vérifiez les informations officielles avant le voyage.|Проверьте официальную информацию перед поездкой.
+View attraction|Sehenswürdigkeit ansehen|Voir l’attraction|Посмотреть достопримечательность
+Attraction unavailable|Sehenswürdigkeit nicht verfügbar|Attraction indisponible|Достопримечательность недоступна
+About this attraction|Über diese Sehenswürdigkeit|À propos de cette attraction|Об этой достопримечательности
+Visiting information|Besucherinformationen|Informations de visite|Информация о посещении
+Suggested visit duration|Empfohlene Besuchsdauer|Durée de visite suggérée|Рекомендуемая длительность посещения
+Opening hours & admission|Öffnungszeiten und Eintritt|Horaires et admission|Часы работы и вход
+Accessibility considerations|Hinweise zur Barrierefreiheit|Informations d’accessibilité|Доступность
+Travel advice|Reisehinweise|Conseils de voyage|Советы путешественникам
+Nearby attractions|Sehenswürdigkeiten in der Nähe|Attractions à proximité|Достопримечательности поблизости
+Location & directions|Lage und Wegbeschreibung|Emplacement et itinéraire|Местоположение и маршрут
+DESTINATION PHOTOGRAPHY|REISEZIELFOTOGRAFIE|PHOTOGRAPHIES DE DESTINATION|ФОТОГРАФИИ НАПРАВЛЕНИЯ
+Explore in pictures|In Bildern entdecken|Découvrir en images|Исследуйте в фотографиях
+More photographs|Weitere Fotos|Plus de photos|Больше фотографий
+Photo unavailable|Foto nicht verfügbar|Photo indisponible|Фото недоступно
+THE DESTINATION IN DETAIL|DAS REISEZIEL IM DETAIL|LA DESTINATION EN DÉTAIL|НАПРАВЛЕНИЕ ПОДРОБНО
+History, identity & highlights|Geschichte, Identität und Highlights|Histoire, identité et points forts|История, особенности и главное
+What makes this destination special|Was dieses Reiseziel besonders macht|Ce qui rend cette destination unique|Что делает это направление особенным
+When to visit & how to get there|Reisezeit und Anreise|Quand venir et comment y aller|Когда ехать и как добраться
+Best time to visit|Beste Reisezeit|Meilleure période|Лучшее время для посещения
+Getting there|Anreise|Comment y aller|Как добраться
+Local transport|Nahverkehr|Transport local|Местный транспорт
+Local food & dining|Essen und Restaurants|Cuisine locale et restaurants|Местная кухня и питание
+Suggested length of stay|Empfohlene Aufenthaltsdauer|Durée de séjour suggérée|Рекомендуемая продолжительность пребывания
+Seasonal weather guidance|Saisonale Wetterhinweise|Informations météo saisonnières|Сезонные погодные рекомендации
+Seasonal guidance is not a live weather forecast.|Saisonhinweise sind keine aktuelle Wettervorhersage.|Ces indications ne sont pas une prévision météo en direct.|Сезонные рекомендации не являются актуальным прогнозом.
+Nearby destinations & day trips|Nahe Reiseziele und Tagesausflüge|Destinations proches et excursions|Близлежащие направления и экскурсии
+Sources & further reading|Quellen und weiterführende Literatur|Sources et lectures complémentaires|Источники и дополнительная информация
+Stay details|Unterkunftsdetails|Détails de l’hébergement|Подробности проживания
+Room options|Zimmeroptionen|Types de chambres|Варианты номеров
+Facilities & amenities|Ausstattung und Annehmlichkeiten|Équipements et services|Удобства и услуги
+Check-in & check-out|An- und Abreise|Arrivée et départ|Заезд и выезд
+Meals & extras|Mahlzeiten und Extras|Repas et suppléments|Питание и дополнительные услуги
+Cancellation conditions|Stornobedingungen|Conditions d’annulation|Условия отмены
+Vehicle & journey details|Fahrzeug- und Reisedetails|Détails du véhicule et du trajet|Детали автомобиля и поездки
+Vehicle capacity|Fahrzeugkapazität|Capacité du véhicule|Вместимость автомобиля
+Travel arrangements|Reiseorganisation|Organisation du trajet|Организация поездки
+Rate breakdown|Preisaufschlüsselung|Détail du tarif|Разбивка стоимости
+Driver preference|Fahrerwunsch|Préférence de chauffeur|Предпочтение водителя
+Passengers maximum|Maximale Fahrgastzahl|Nombre maximal de passagers|Максимум пассажиров
+Tour details & inclusions|Tourdetails und Leistungen|Détails et inclusions du circuit|Детали тура и включённые услуги
+Tour style|Reiseart|Type de circuit|Тип тура
+Proposed inclusions|Vorgeschlagene Leistungen|Inclusions proposées|Предлагаемые услуги
+Not included in estimate|Nicht in der Schätzung enthalten|Non inclus dans l’estimation|Не включено в оценку
+Pickup & drop-off|Abholung und Zielort|Prise en charge et dépose|Подача и высадка
+Changes & cancellation|Änderungen und Stornierung|Modifications et annulation|Изменения и отмена
+Experience details|Erlebnisdetails|Détails de l’expérience|Детали впечатления
+What to expect|Was Sie erwartet|À quoi s’attendre|Что ожидать
+Before you go|Vor der Reise|Avant de partir|Перед поездкой
+Inclusions & exclusions|Ein- und Ausschlüsse|Inclusions et exclusions|Включено и не включено
+Weather & changes|Wetter und Änderungen|Météo et modifications|Погода и изменения
+Suggested attractions|Empfohlene Sehenswürdigkeiten|Attractions suggérées|Рекомендуемые достопримечательности
 `.trim().split("\n").map(r=>r.split("|"));
 export const dictionaries=Object.fromEntries(["de","fr","ru"].map((l,i)=>[l,Object.fromEntries(rows.map(r=>[r[0],r[i+1]]))]));
