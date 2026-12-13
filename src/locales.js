@@ -701,5 +701,33 @@ Before you go|Vor der Reise|Avant de partir|Перед поездкой
 Inclusions & exclusions|Ein- und Ausschlüsse|Inclusions et exclusions|Включено и не включено
 Weather & changes|Wetter und Änderungen|Météo et modifications|Погода и изменения
 Suggested attractions|Empfohlene Sehenswürdigkeiten|Attractions suggérées|Рекомендуемые достопримечательности
+Trip assistant|Reiseassistent|Assistant de voyage|Помощник путешествий
+Try the trip assistant|Reiseassistent ausprobieren|Essayer l’assistant de voyage|Попробовать помощник
+ATLAS TRIP ASSISTANT|ATLAS-REISEASSISTENT|ASSISTANT DE VOYAGE ATLAS|ПОМОЩНИК ПУТЕШЕСТВИЙ ATLAS
+Tell us about your dream trip.|Erzählen Sie uns von Ihrer Traumreise.|Parlez-nous de votre voyage rêvé.|Расскажите о путешествии мечты.
+Describe your holiday, review your preferences and build a personalized sample journey.|Beschreiben Sie Ihren Urlaub, prüfen Sie Ihre Wünsche und erstellen Sie eine Beispielreise.|Décrivez vos vacances, vérifiez vos préférences et créez un voyage fictif personnalisé.|Опишите отпуск, проверьте предпочтения и создайте пример путешествия.
+Trip conversation|Reisegespräch|Conversation de voyage|Обсуждение поездки
+Start over|Neu beginnen|Recommencer|Начать заново
+Describe your trip|Reise beschreiben|Décrivez votre voyage|Опишите поездку
+Send|Senden|Envoyer|Отправить
+Preferred destinations|Bevorzugte Reiseziele|Destinations préférées|Предпочтительные направления
+Must-see attractions|Sehenswürdigkeiten, die Sie sehen möchten|Attractions incontournables|Обязательные достопримечательности
+Review your trip preferences|Reisewünsche prüfen|Vérifiez vos préférences|Проверьте предпочтения поездки
+Sample accommodation subtotal|Beispielsumme Unterkunft|Sous-total hébergement fictif|Примерная стоимость жилья
+Sample transport subtotal|Beispielsumme Transport|Sous-total transport fictif|Примерная стоимость транспорта
+Unpriced services|Nicht bepreiste Leistungen|Services non chiffrés|Услуги без оценки
+Morning|Morgen|Matin|Утро
+Afternoon|Nachmittag|Après-midi|День
+Evening|Abend|Soir|Вечер
+Local discovery and flexible time|Lokale Entdeckungen und freie Zeit|Découvertes locales et temps libre|Местные открытия и свободное время
+Rest and local dining|Erholung und lokales Essen|Repos et cuisine locale|Отдых и местная кухня
+Choose fewer destinations or increase your trip length.|Wählen Sie weniger Reiseziele oder verlängern Sie Ihre Reise.|Choisissez moins de destinations ou prolongez votre voyage.|Выберите меньше направлений или увеличьте длительность поездки.
+Custom island journey|Individuelle Inselreise|Voyage personnalisé sur l’île|Индивидуальное путешествие по острову
+Selected destinations are kept in the order you choose. An empty selection uses a suggested route.|Reiseziele bleiben in Ihrer Reihenfolge. Ohne Auswahl wird eine Route vorgeschlagen.|Les destinations suivent votre ordre. Sans sélection, un itinéraire est proposé.|Направления сохраняются в выбранном порядке. Без выбора предлагается маршрут.
+Tell me your travel duration, budget, group size, interests and preferred destinations.|Nennen Sie Reisedauer, Budget, Gruppengröße, Interessen und Reiseziele.|Indiquez durée, budget, taille du groupe, intérêts et destinations.|Укажите длительность, бюджет, размер группы, интересы и направления.
+I have updated the suggested preferences. Review the trip details and preferred stops, then generate your sample itinerary.|Ich habe die vorgeschlagenen Wünsche aktualisiert. Prüfen Sie Reisedaten und Stopps und erstellen Sie eine Beispielroute.|J’ai actualisé les préférences suggérées. Vérifiez les détails et étapes puis générez votre itinéraire fictif.|Предложенные предпочтения обновлены. Проверьте детали и остановки, затем создайте пример маршрута.
+Your sample itinerary is ready. Review the schedule, unpriced services and estimated costs before saving.|Ihre Beispielroute ist fertig. Prüfen Sie Zeitplan, nicht bepreiste Leistungen und Schätzkosten vor dem Speichern.|Votre itinéraire fictif est prêt. Vérifiez le programme, les services non chiffrés et les estimations avant de l’enregistrer.|Пример маршрута готов. Проверьте расписание, услуги без оценки и примерные расходы.
+Interactive rule-based preview · English request parsing only. No live AI model, pricing, availability or route calculation is connected. Use sample details only.|Interaktive Regelvorschau · nur englische Eingaben. Keine Live-KI, Preise, Verfügbarkeit oder Routenberechnung. Nur Beispieldaten verwenden.|Aperçu interactif à règles · saisie en anglais uniquement. Pas d’IA, de tarifs, de disponibilités ou de calcul d’itinéraire en direct. Utilisez uniquement des données fictives.|Интерактивное демо на правилах · разбор запросов только на английском. ИИ, цены, доступность и маршрутизация не подключены. Используйте тестовые данные.
+Sample schedule only. Road times, arrival and departure hours, attraction fees, meals, availability and supplier charges are not verified. Some days may need reordering.|Nur Beispielplan. Fahrzeiten, An- und Abreisezeiten, Eintritt, Mahlzeiten, Verfügbarkeit und Anbietergebühren sind ungeprüft. Tage müssen eventuell umsortiert werden.|Programme fictif uniquement. Trajets, horaires, entrées, repas, disponibilité et frais ne sont pas vérifiés. Certains jours devront être réorganisés.|Только пример расписания. Время в пути, прибытие и отъезд, входные билеты, питание, доступность и сборы не проверены. Возможно, дни потребуется переставить.
 `.trim().split("\n").map(r=>r.split("|"));
 export const dictionaries=Object.fromEntries(["de","fr","ru"].map((l,i)=>[l,Object.fromEntries(rows.map(r=>[r[0],r[i+1]]))]));

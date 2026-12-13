@@ -13,3 +13,6 @@ Adaptive primary navigation keeps links on one line and places overflow in More;
 
 ### Detailed guides & marketplace detail v0.5.0
 Expanded original editorial content for all 15 destinations, additional Galle and other attractions, individual attraction routes, visit guidance, source links and a credited Galle photo gallery. Supplier detail sections describe sample room assumptions, vehicle capacity, rate exclusions, tour inclusions to confirm and activity considerations. No invented supplier amenities or confirmed operating hours. Existing local edits retained; new editorial fields editable in destination CMS. New English editorial content and UI labels are translation-ready; full translations are not yet supplied. No live weather, road routing or news feed.
+
+### v0.5.1 Trip assistant prototype
+Local English keyword parsing, editable preferences, ordered destinations, must-see attraction selection, proposed daily slots and priced hotel/vehicle subtotals. Unpriced services remain explicit; no live LLM or route optimization. Draft is session-local and can be saved to existing demo itinerary editor. Added licensed Unawatuna and Colombo photographs and matching attraction photos where available. Full editorial translations and supplier media remain pending.
