@@ -1,0 +1,11 @@
+export function createPlan({days=7,travelers=2,budget=1000,interest="Balanced",pace="Relaxed",start="",catalog=[]}){
+ const n=Math.max(2,Math.min(21,Math.floor(Number(days)||7))),p=Math.max(1,Math.min(9,Math.floor(Number(travelers)||2))),b=Math.max(1,Number(budget)||1000);
+ const routes={Balanced:["Negombo","Sigiriya","Kandy","Ella","Galle","Mirissa","Colombo"],Heritage:["Negombo","Sigiriya","Kandy","Galle","Colombo"],Nature:["Negombo","Hatton","Ella","Nuwara Eliya","Galle","Colombo"],Coast:["Negombo","Galle","Mirissa","Bentota","Colombo"],Wildlife:["Negombo","Sigiriya","Yala","Galle","Colombo"]};
+ const available=catalog.filter(x=>x.active!==false);const route=(routes[interest]||routes.Balanced).filter(l=>available.some(x=>x.kind==="destinations"&&x.location===l));if(!route.length)return {days:[],total:0,budget:b,travelers:p,warning:"No active destinations."};
+ const get=(kind,location)=>available.filter(x=>x.kind===kind&&x.location===location).sort((a,b)=>a.price-b.price)[0];
+ const vehicle=available.filter(x=>x.kind==="vehicles"&&x.unit==="day"&&x.capacity>=p).sort((a,b)=>a.price-b.price)[0];
+ const stopCount=Math.min(route.length,pace==="Relaxed"?Math.max(2,Math.ceil(n/2)):n);
+ const stops=Array.from({length:stopCount},(_,i)=>route[Math.round(i*(route.length-1)/Math.max(1,stopCount-1))]);
+ const rows=Array.from({length:n},(_,i)=>{const location=stops[Math.min(stops.length-1,Math.floor(i*stops.length/n))];const stay=i===n-1?null:get("hotels",location);const experience=i===0||i===n-1?null:get("experiences",location);const cost=(stay?.price||0)*Math.ceil(p/2)+(experience?.price||0)*p+(vehicle?.price||0);return {day:i+1,location,activity:i===0?"Arrive & settle in":i===n-1?"Departure preparation":experience?.title||"Explore at your own pace",hotel:i===n-1?"Departure day":stay?.title||"Stay not priced",vehicle:vehicle?.title||"Transport not priced",cost};});
+ const total=rows.reduce((s,r)=>s+r.cost,0);return {days:rows,total,budget:b,travelers:p,start,interest,pace,warning:"Illustrative subtotal only; unpriced stays, meals, fees and actual route times are excluded. Verify availability and routing."};
+}

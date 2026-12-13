@@ -1,3 +1,3 @@
-# Island Atlas
+# Island Atlas — Sri Lanka travel frontend
 
-Sri Lanka travel platform — frontend prototype. All prices, inventory, booking requests and accounts are demo data. No real reservations, payment, or authentication. Do not enter personal information.
+React + Vite, React Router, Lucide icons. Run npm install, npm test, npm run dev or npm run build. Routes: /, /destinations, /hotels, /vehicles, /tours, /experiences, /deals, /planner, /account, /admin, /journal. All inventory, prices, requests, and login states are synthetic demo data in browser localStorage. No real authentication, booking, payment, AI, or live supplier availability. Never enter real personal information. Admin is a public preview, not an authorization boundary. Reset via Admin. Planner is deterministic and only illustrative, not route validated. The backend must own identity, roles, supplier availability, payments and booking state. Original theme; LessTaxi used as functional reference. Photo credits available in footer; photographs illustrate regions, not suppliers. Production indexing disabled intentionally.
