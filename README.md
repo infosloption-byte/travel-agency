@@ -28,3 +28,5 @@ Explore Nearby uses four columns from 1200px, three from 901px, two from 621px a
 
 ### v0.6.3
 Four-column nearby destination cards, compact icon-based attraction filters, destination-specific photo references and bounded build-time Wikimedia cache with attribution. Browser fallback attempts regional photos before a labeled local illustration. No claim of complete verified photo coverage until the build cache and browser image checks pass.
+
+All 15 destinations now have manually sourced, attributed direct Wikimedia references (Hiriketiya uses a labeled nearby Dickwella image). Additional exact attraction sources include Galle Clock Tower, Dutch Reformed Church, Maritime Museum, Meeran Mosque and lighthouse. Local cache availability depends on upstream responses; remaining attraction-specific coverage is not complete.
