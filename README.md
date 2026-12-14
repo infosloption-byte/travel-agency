@@ -22,3 +22,6 @@ Consolidated responsive destination filters and custom keyboard-accessible dropd
 
 ### v0.6.1 Attraction photographs and quick cart
 Explore Nearby uses three desktop columns, two tablet columns and one mobile column. Lazy place-specific Commons filename or Wikipedia article image resolution with license and attribution validation; regional imagery explicitly labeled, missing photos have a fallback and source-search link. Admin may set an exact Commons filename for an attraction. External photo availability and article image matches require visual verification; no photos downloaded or bundled. Header cart opens a native modal right-side drawer with shared reviewed cart data, removal, totals, details, keyboard dismissal and full-cart navigation. No checkout, supplier or backend changes.
+
+### v0.6.2
+Explore Nearby uses four columns from 1200px, three from 901px, two from 621px and one on mobile. All native select controls across the app use the shared themed select with viewport-aware floating menu, keyboard navigation and stable localized option values. Existing form handlers and cart data are retained. Browser interaction verification remains separate from unit tests.
