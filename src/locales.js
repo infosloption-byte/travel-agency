@@ -764,5 +764,15 @@ View details|Details ansehen|Voir les détails|Подробнее
 Source|Quelle|Source|Источник
 OpenStreetMap base map. Pins and straight-line distances are approximate. Reference venues are not verified suppliers; no live prices, opening hours or availability.|OpenStreetMap-Grundkarte. Punkte und Luftlinienentfernungen sind ungefähr. Keine geprüften Anbieter; keine Live-Preise, Öffnungszeiten oder Verfügbarkeit.|Carte OpenStreetMap. Repères et distances à vol d’oiseau approximatifs. Les lieux ne sont pas des fournisseurs vérifiés ; pas de tarifs, horaires ou disponibilités en direct.|Карта OpenStreetMap. Точки и расстояния по прямой приблизительны. Места не являются проверенными поставщиками; актуальные цены, часы и доступность отсутствуют.
 Distances are straight-line between destination reference points. Time windows are illustrative calculations using a 1.2–1.7 road-distance factor and 25–45 km/h, not measured routes or traffic-aware ETAs. Open directions for actual routing.|Entfernungen sind Luftlinien. Zeitfenster sind Beispiele mit Straßenfaktor 1,2–1,7 und 25–45 km/h, keine gemessenen Routen oder Verkehrszeiten. Öffnen Sie die Wegbeschreibung.|Distances à vol d’oiseau. Les durées sont des estimations avec un facteur routier de 1,2–1,7 et 25–45 km/h, pas des itinéraires mesurés ni des temps tenant compte du trafic. Consultez l’itinéraire.|Расстояния по прямой. Время рассчитано примерно с коэффициентом дороги 1,2–1,7 и скоростью 25–45 км/ч, без измеренного маршрута и пробок. Откройте маршрут.
+Your trip cart|Ihr Reisewarenkorb|Votre panier voyage|Ваша корзина путешествий
+Close cart|Warenkorb schließen|Fermer le panier|Закрыть корзину
+View full cart|Gesamten Warenkorb ansehen|Voir le panier complet|Открыть всю корзину
+Continue exploring|Weiter entdecken|Continuer à explorer|Продолжить исследование
+Collect stays, private vehicles, tours and activities.|Sammeln Sie Unterkünfte, Privatfahrzeuge, Touren und Aktivitäten.|Rassemblez hébergements, véhicules privés, circuits et activités.|Объединяйте жильё, частный транспорт, туры и занятия.
+Review unavailable or changed services in your cart.|Prüfen Sie nicht verfügbare oder geänderte Leistungen im Warenkorb.|Vérifiez les services indisponibles ou modifiés dans le panier.|Проверьте недоступные или изменённые услуги в корзине.
+Regional photograph|Regionales Foto|Photographie régionale|Фотография региона
+Loading photograph…|Foto wird geladen…|Chargement de la photo…|Загрузка фотографии…
+Find photographs|Fotos finden|Trouver des photos|Найти фотографии
+Cropped|Zugeschnitten|Recadrée|Обрезано
 `.trim().split("\n").map(r=>r.split("|"));
 export const dictionaries=Object.fromEntries(["de","fr","ru"].map((l,i)=>[l,Object.fromEntries(rows.map(r=>[r[0],r[i+1]]))]));
