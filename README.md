@@ -25,3 +25,6 @@ Explore Nearby uses three desktop columns, two tablet columns and one mobile col
 
 ### v0.6.2
 Explore Nearby uses four columns from 1200px, three from 901px, two from 621px and one on mobile. All native select controls across the app use the shared themed select with viewport-aware floating menu, keyboard navigation and stable localized option values. Existing form handlers and cart data are retained. Browser interaction verification remains separate from unit tests.
+
+### v0.6.3
+Four-column nearby destination cards, compact icon-based attraction filters, destination-specific photo references and bounded build-time Wikimedia cache with attribution. Browser fallback attempts regional photos before a labeled local illustration. No claim of complete verified photo coverage until the build cache and browser image checks pass.

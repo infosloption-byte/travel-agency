@@ -774,5 +774,6 @@ Regional photograph|Regionales Foto|Photographie régionale|Фотография
 Loading photograph…|Foto wird geladen…|Chargement de la photo…|Загрузка фотографии…
 Find photographs|Fotos finden|Trouver des photos|Найти фотографии
 Cropped|Zugeschnitten|Recadrée|Обрезано
+Illustrative landscape|Illustrative Landschaft|Paysage illustratif|Иллюстрация пейзажа
 `.trim().split("\n").map(r=>r.split("|"));
 export const dictionaries=Object.fromEntries(["de","fr","ru"].map((l,i)=>[l,Object.fromEntries(rows.map(r=>[r[0],r[i+1]]))]));
