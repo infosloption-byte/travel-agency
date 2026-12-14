@@ -729,5 +729,40 @@ I have updated the suggested preferences. Review the trip details and preferred 
 Your sample itinerary is ready. Review the schedule, unpriced services and estimated costs before saving.|Ihre Beispielroute ist fertig. Prüfen Sie Zeitplan, nicht bepreiste Leistungen und Schätzkosten vor dem Speichern.|Votre itinéraire fictif est prêt. Vérifiez le programme, les services non chiffrés et les estimations avant de l’enregistrer.|Пример маршрута готов. Проверьте расписание, услуги без оценки и примерные расходы.
 Interactive rule-based preview · English request parsing only. No live AI model, pricing, availability or route calculation is connected. Use sample details only.|Interaktive Regelvorschau · nur englische Eingaben. Keine Live-KI, Preise, Verfügbarkeit oder Routenberechnung. Nur Beispieldaten verwenden.|Aperçu interactif à règles · saisie en anglais uniquement. Pas d’IA, de tarifs, de disponibilités ou de calcul d’itinéraire en direct. Utilisez uniquement des données fictives.|Интерактивное демо на правилах · разбор запросов только на английском. ИИ, цены, доступность и маршрутизация не подключены. Используйте тестовые данные.
 Sample schedule only. Road times, arrival and departure hours, attraction fees, meals, availability and supplier charges are not verified. Some days may need reordering.|Nur Beispielplan. Fahrzeiten, An- und Abreisezeiten, Eintritt, Mahlzeiten, Verfügbarkeit und Anbietergebühren sind ungeprüft. Tage müssen eventuell umsortiert werden.|Programme fictif uniquement. Trajets, horaires, entrées, repas, disponibilité et frais ne sont pas vérifiés. Certains jours devront être réorganisés.|Только пример расписания. Время в пути, прибытие и отъезд, входные билеты, питание, доступность и сборы не проверены. Возможно, дни потребуется переставить.
+All categories|Alle Kategorien|Toutes les catégories|Все категории
+All destinations|Alle Reiseziele|Toutes les destinations|Все направления
+Search destinations|Reiseziele suchen|Rechercher des destinations|Поиск направлений
+Name Z–A|Name Z–A|Nom Z–A|По названию Z–A
+All places|Alle Orte|Tous les lieux|Все места
+Beaches & nature|Strände und Natur|Plages et nature|Пляжи и природа
+Places to stay|Unterkünfte|Hébergements|Где остановиться
+Places to eat|Restaurants und Cafés|Restaurants et cafés|Где поесть
+Essentials|Wichtige Dienste|Services essentiels|Необходимые услуги
+Shopping|Einkaufen|Shopping|Покупки
+Destination location|Lage des Reiseziels|Localisation de la destination|Расположение направления
+Interactive destination map|Interaktive Karte|Carte interactive de la destination|Интерактивная карта направления
+Open Google Maps|Google Maps öffnen|Ouvrir Google Maps|Открыть Google Maps
+Search on Google Maps|In Google Maps suchen|Rechercher sur Google Maps|Поиск в Google Maps
+Find more places on Google Maps|Weitere Orte in Google Maps finden|Trouver d’autres lieux sur Google Maps|Найти больше мест в Google Maps
+EXPLORE THE AREA|UMGEBUNG ERKUNDEN|EXPLORER LES ENVIRONS|ИССЛЕДУЙТЕ ОКРЕСТНОСТИ
+Discover on the map|Auf der Karte entdecken|Découvrir sur la carte|Исследуйте на карте
+Map categories|Kartenkategorien|Catégories de la carte|Категории карты
+Search mapped places|Kartierte Orte suchen|Rechercher les lieux cartographiés|Поиск мест на карте
+Search by name|Nach Namen suchen|Rechercher par nom|Поиск по названию
+No mapped entries match this selection.|Keine kartierten Orte passen zur Auswahl.|Aucun lieu cartographié ne correspond.|Нет мест по выбранным условиям.
+Map reference only · not bookable through Island Atlas.|Nur Kartenreferenz · nicht über Island Atlas buchbar.|Repère cartographique uniquement · non réservable via Island Atlas.|Только ориентир на карте · нельзя забронировать через Island Atlas.
+Mapped reference, not an Island Atlas booking listing.|Kartierter Ort, kein Island Atlas-Buchungsangebot.|Lieu cartographié, non réservable via Island Atlas.|Место на карте, не предложение для бронирования Island Atlas.
+Loading map…|Karte wird geladen…|Chargement de la carte…|Загрузка карты…
+Some map tiles could not load. Use Google Maps for the location.|Einige Kartenkacheln konnten nicht geladen werden. Nutzen Sie Google Maps.|Certaines tuiles n’ont pas chargé. Utilisez Google Maps.|Некоторые части карты не загрузились. Используйте Google Maps.
+Shaded circle shows the approximate area, not an official boundary.|Der Kreis zeigt die ungefähre Umgebung, keine offizielle Grenze.|Le cercle indique la zone approximative, pas une limite officielle.|Круг показывает примерную область, не официальную границу.
+PLAN YOUR JOURNEY|PLANEN SIE IHRE REISE|PLANIFIEZ VOTRE VOYAGE|ПЛАНИРУЙТЕ ПУТЕШЕСТВИЕ
+Practical information to help you plan your stay.|Praktische Informationen für Ihren Aufenthalt.|Informations pratiques pour préparer votre séjour.|Практическая информация для планирования поездки.
+Useful travel resources|Nützliche Reiseinformationen|Ressources de voyage utiles|Полезные туристические ресурсы
+BEYOND THE DESTINATION|ÜBER DAS REISEZIEL HINAUS|AU-DELÀ DE LA DESTINATION|ЗА ПРЕДЕЛАМИ НАПРАВЛЕНИЯ
+Rough planning estimate|Grobe Planungsschätzung|Estimation approximative|Приблизительная оценка
+View details|Details ansehen|Voir les détails|Подробнее
+Source|Quelle|Source|Источник
+OpenStreetMap base map. Pins and straight-line distances are approximate. Reference venues are not verified suppliers; no live prices, opening hours or availability.|OpenStreetMap-Grundkarte. Punkte und Luftlinienentfernungen sind ungefähr. Keine geprüften Anbieter; keine Live-Preise, Öffnungszeiten oder Verfügbarkeit.|Carte OpenStreetMap. Repères et distances à vol d’oiseau approximatifs. Les lieux ne sont pas des fournisseurs vérifiés ; pas de tarifs, horaires ou disponibilités en direct.|Карта OpenStreetMap. Точки и расстояния по прямой приблизительны. Места не являются проверенными поставщиками; актуальные цены, часы и доступность отсутствуют.
+Distances are straight-line between destination reference points. Time windows are illustrative calculations using a 1.2–1.7 road-distance factor and 25–45 km/h, not measured routes or traffic-aware ETAs. Open directions for actual routing.|Entfernungen sind Luftlinien. Zeitfenster sind Beispiele mit Straßenfaktor 1,2–1,7 und 25–45 km/h, keine gemessenen Routen oder Verkehrszeiten. Öffnen Sie die Wegbeschreibung.|Distances à vol d’oiseau. Les durées sont des estimations avec un facteur routier de 1,2–1,7 et 25–45 km/h, pas des itinéraires mesurés ni des temps tenant compte du trafic. Consultez l’itinéraire.|Расстояния по прямой. Время рассчитано примерно с коэффициентом дороги 1,2–1,7 и скоростью 25–45 км/ч, без измеренного маршрута и пробок. Откройте маршрут.
 `.trim().split("\n").map(r=>r.split("|"));
 export const dictionaries=Object.fromEntries(["de","fr","ru"].map((l,i)=>[l,Object.fromEntries(rows.map(r=>[r[0],r[i+1]]))]));
