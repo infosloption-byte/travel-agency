@@ -1,4 +1,4 @@
-export const money=n=>"$"+Number(n||0).toLocaleString("en-US",{maximumFractionDigits:2});
+export {formatMoney as money} from "./currency.js";
 export const today=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-")};
 export const locations={"Negombo":[7.21,79.84],"Colombo":[6.93,79.85],"Sigiriya":[7.96,80.76],"Kandy":[7.29,80.64],"Hatton":[6.89,80.60],"Ella":[6.87,81.05],"Nuwara Eliya":[6.97,80.77],"Galle":[6.03,80.22],"Mirissa":[5.95,80.46],"Yala":[6.37,81.50],"Trincomalee":[8.57,81.23],"Bentota":[6.42,79.99],"Jaffna":[9.66,80.02],"Unawatuna":[6.01,80.25],"Tangalle":[6.02,80.80],"Hiriketiya":[5.96,80.71]};
 export const bundlesSeed=[{id:"bundle1",title:"Culture & coast",description:"Heritage walks, a boutique stay and a private driver.",items:["h1","v1","e3"],active:true},{id:"bundle2",title:"Hill country escape",description:"Mountain stay, tea estate experience and private transport.",items:["h2","v2","e2"],active:true}];

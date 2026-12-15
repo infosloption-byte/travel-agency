@@ -42,3 +42,6 @@ Desktop benefit cards retain their detailed design; tablet and mobile use four c
 
 ### v0.7.0 Traveler and discovery readiness
 Three-step demo checkout, request receipt, sample profiles and companions, downloadable plain-text records and itineraries, status-based local notifications, travel information center and static SEO preview pages, sitemap, robots and llms.txt. Public preview remains noindex. No real authentication, payment, voucher, messaging or backend. New labels and travel-topic summaries have DE/FR/RU translations; full UI/editorial and exact photo coverage remain incomplete. CMS audits help identify remaining content. No supplier changes.
+
+### v0.7.1
+Compact traveler account headings; removed duplicate panel titles. Header and footer use fixed native language names and persistent currency preference. Daily USD-based ExchangeRate-API display conversions with attribution and cached rates; USD remains the canonical amount for records, admin, documents and assistant chat parsing. Numeric catalog filters and planner budgets convert back to USD. Sri Lanka clock uses Asia/Colombo; Colombo weather uses Open-Meteo non-commercial preview API, with attribution and explicit unavailable state. Commercial weather service terms must be arranged before launch. No new backend or real payment.

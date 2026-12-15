@@ -848,5 +848,20 @@ Respect places of worship, ask about dress and photography rules, and support re
 Check exchange rates, card acceptance and cash needs. Confirm quoted currencies, taxes and extra fees; keep copies of your travel documents securely.|Prüfen Sie Wechselkurse, Kartenakzeptanz und Bargeldbedarf. Bestätigen Sie Währungen, Steuern und Zusatzgebühren; bewahren Sie Kopien Ihrer Reisedokumente sicher auf.|Vérifiez les taux de change, l’acceptation des cartes et vos besoins en espèces. Confirmez devises, taxes et frais ; conservez vos copies de documents en sécurité.|Проверьте курсы обмена, приём карт и необходимость наличных. Уточните валюту, налоги и доплаты; храните копии документов безопасно.
 Confirm step-free access, child seats, dietary needs, facilities and suitable walking distances directly with accommodation and transport providers.|Klären Sie stufenlosen Zugang, Kindersitze, Ernährung, Ausstattung und geeignete Gehstrecken direkt mit Unterkunft und Transportanbieter.|Confirmez l’accès sans marches, les sièges enfants, les besoins alimentaires, les équipements et les distances à pied auprès des prestataires.|Уточняйте безбарьерный доступ, детские кресла, питание, удобства и подходящие пешие расстояния непосредственно у поставщиков жилья и транспорта.
 Sri Lanka Tourism provides tourist information through its 1912 hotline. For emergencies use the appropriate local emergency service and follow official advice.|Sri Lanka Tourism bietet Auskünfte über die Hotline 1912. Nutzen Sie in Notfällen den zuständigen örtlichen Notdienst und folgen Sie offiziellen Hinweisen.|Sri Lanka Tourism fournit des informations au 1912. En cas d’urgence, utilisez le service local approprié et suivez les conseils officiels.|Sri Lanka Tourism предоставляет туристическую информацию по номеру 1912. В экстренных случаях обращайтесь в соответствующую местную службу и следуйте официальным рекомендациям.
+Display currency|Anzeigewährung|Devise d’affichage|Валюта отображения
+Total budget|Gesamtbudget|Budget total|Общий бюджет
+Estimated cost|Geschätzte Kosten|Coût estimé|Оценочная стоимость
+Weather unavailable|Wetter nicht verfügbar|Météo indisponible|Погода недоступна
+Colombo weather|Wetter in Colombo|Météo à Colombo|Погода в Коломбо
+Tomorrow|Morgen|Demain|Завтра
+Clear|Klar|Dégagé|Ясно
+Partly cloudy|Teilweise bewölkt|Partiellement nuageux|Переменная облачность
+Cloudy|Bewölkt|Nuageux|Облачно
+Fog|Nebel|Brouillard|Туман
+Thunderstorms|Gewitter|Orages|Грозы
+Rain|Regen|Pluie|Дождь
+Weather|Wetter|Météo|Погода
+USD only|Nur USD|USD uniquement|Только USD
+Budget amounts in chat prompts are interpreted in USD.|Budgetbeträge in Chat-Eingaben werden in USD interpretiert.|Les budgets saisis dans le chat sont interprétés en USD.|Суммы бюджета в чате интерпретируются в долларах США.
 `.trim().split("\n").map(r=>r.split("|"));
 export const dictionaries=Object.fromEntries(["de","fr","ru"].map((l,i)=>[l,Object.fromEntries(rows.map(r=>[r[0],r[i+1]]))]));
