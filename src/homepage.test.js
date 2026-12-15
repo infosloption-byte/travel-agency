@@ -1,0 +1,4 @@
+import test from "node:test";import assert from "node:assert/strict";import {articles,photos} from "./data.js";import {fourthJournalNote,mergeJournalUpdate,homepageNotes} from "./homepage.js";
+test("fresh homepage shows four travel notes with available photo keys",()=>{assert.equal(homepageNotes(articles).length,4);assert.ok(articles.every(p=>photos[p.photo]));assert.equal(articles.at(-1).id,fourthJournalNote.id)});
+test("journal migration preserves edits and never duplicates the new article",()=>{const edited=[{title:"My edited note",body:"Custom body",photo:"tea"}];const next=mergeJournalUpdate(edited);assert.deepEqual(next[0],edited[0]);assert.equal(next.length,2);assert.equal(mergeJournalUpdate(next),next);assert.equal(mergeJournalUpdate(articles),articles)});
+test("home limits notes to four without removing journal content",()=>{const all=[...articles,{title:"Additional note"}];assert.equal(homepageNotes(all).length,4);assert.equal(all.length,5)});

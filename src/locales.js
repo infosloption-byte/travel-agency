@@ -787,5 +787,12 @@ Search places or destinations|Orte oder Reiseziele suchen|Rechercher des lieux o
 Discover Sri Lanka on the map.|Sri Lanka auf der Karte entdecken.|Découvrez le Sri Lanka sur la carte.|Откройте Шри-Ланку на карте.
 Select a place to explore.|Wählen Sie einen Ort aus.|Sélectionnez un lieu à explorer.|Выберите место для изучения.
 Explore local places|Lokale Orte erkunden|Explorer les lieux locaux|Исследуйте местные места
+Why Island Atlas|Warum Island Atlas|Pourquoi Island Atlas|Почему Island Atlas
+Build a journey around your interests, dates and budget.|Planen Sie Ihre Reise nach Interessen, Reisedaten und Budget.|Créez un voyage selon vos intérêts, vos dates et votre budget.|Создайте поездку с учётом интересов, дат и бюджета.
+Explore flexible transport for every leg of your trip.|Entdecken Sie flexible Transportmöglichkeiten für jede Etappe.|Découvrez des transports flexibles à chaque étape du voyage.|Подберите транспорт для каждого этапа путешествия.
+Discover sample stays across the coast, hills and cities.|Entdecken Sie Beispielunterkünfte an der Küste, in den Bergen und in Städten.|Découvrez des exemples de séjours sur la côte, dans les collines et en ville.|Откройте варианты проживания на побережье, в горах и городах.
+Compare preview rates and request a tailored quotation.|Vergleichen Sie Beispielpreise und fordern Sie ein individuelles Angebot an.|Comparez les tarifs indicatifs et demandez un devis personnalisé.|Сравните примерные цены и запросите индивидуальное предложение.
+A journey into the highlands|Eine Reise ins Hochland|Un voyage dans les hautes terres|Путешествие в высокогорье
+Take time for Ella's viewpoints, tea-covered hills and railway scenery. Leave room for changing weather and check train schedules before you set off.|Nehmen Sie sich Zeit für Ellas Aussichtspunkte, Teehügel und Eisenbahnlandschaften. Berücksichtigen Sie Wetterwechsel und prüfen Sie die Fahrpläne vor der Abreise.|Prenez le temps de découvrir les points de vue d’Ella, les collines de thé et les paysages ferroviaires. Prévoyez les changements météo et consultez les horaires avant le départ.|Выделите время на виды Эллы, чайные холмы и железнодорожные пейзажи. Учитывайте перемены погоды и проверьте расписание поездов перед выездом.
 `.trim().split("\n").map(r=>r.split("|"));
 export const dictionaries=Object.fromEntries(["de","fr","ru"].map((l,i)=>[l,Object.fromEntries(rows.map(r=>[r[0],r[i+1]]))]));

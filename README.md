@@ -33,3 +33,6 @@ All 15 destinations now have manually sourced, attributed direct Wikimedia refer
 
 ### v0.6.4
 Shared single-row desktop filter toolbar across catalog, global search, driver directory and admin listing/booking filters. Compact transfer quotation fields preserve prefilled journey details. The main map uses geographic Leaflet/OpenStreetMap tiles and seeded destinations, attractions and sourced local points, with searchable synchronized list, category/destination/type/saved filters and guide/service links. No new live POI, route or supplier data. Mobile wraps within the same panel. Existing schematic itinerary diagrams remain unchanged.
+
+### v0.6.5
+Homepage benefit cards link to planning, transport, stays and offers. Homepage journal previews up to four notes in a responsive grid; the full journal remains unchanged. A one-time additive browser-local migration introduces the fourth note without overwriting existing CMS edits. New copy is available in English, German, French and Russian. No backend or booking changes.
