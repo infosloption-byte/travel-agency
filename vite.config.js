@@ -1,0 +1,1 @@
+import {defineConfig} from "vite";export default defineConfig({build:{rollupOptions:{output:{manualChunks(id){if(id.includes("/node_modules/leaflet/"))return "maps";if(/\/node_modules\/(react|react-dom|react-router|react-router-dom|scheduler)\//.test(id))return "react-vendor"}}}}});

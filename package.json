@@ -1,6 +1,6 @@
 {
   "name": "island-atlas",
-  "version": "0.7.1",
+  "version": "0.8.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -14,7 +14,8 @@
     "react-dom": "19.1.1",
     "lucide-react": "0.468.0",
     "react-router-dom": "7.6.3",
-    "leaflet": "1.9.4"
+    "leaflet": "1.9.4",
+    "jspdf": "4.2.1"
   },
   "devDependencies": {
     "vite": "6.3.5"

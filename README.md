@@ -45,3 +45,8 @@ Three-step demo checkout, request receipt, sample profiles and companions, downl
 
 ### v0.7.1
 Compact traveler account headings; removed duplicate panel titles. Header and footer use fixed native language names and persistent currency preference. Daily USD-based ExchangeRate-API display conversions with attribution and cached rates; USD remains the canonical amount for records, admin, documents and assistant chat parsing. Numeric catalog filters and planner budgets convert back to USD. Sri Lanka clock uses Asia/Colombo; Colombo weather uses Open-Meteo non-commercial preview API, with attribution and explicit unavailable state. Commercial weather service terms must be arranged before launch. No new backend or real payment.
+
+### v0.8.0 — frontend readiness
+Branded browser-generated PDF sample records (no valid vouchers or payments); dashboard metrics, next trip and upcoming service lists; persistent local notification history and preferences; nine detailed travel topics translated in four languages, language-specific topic URLs and hreflang, breadcrumb/Article schema and llms-full.txt. Public preview remains noindex. Other multilingual editorial/UI coverage and exact authentic photograph coverage remain incomplete. Improved photo fallback/caching, lazy page and PDF imports, skip link and image decoding. No supplier or backend changes. Browser acceptance and accessibility/performance audits still required.
+
+Added 60 source-matched guide overview, history, visit and tips translations per language. This does not yet cover all long editorial stories, attractions, listings, runtime messages or PDF labels.
