@@ -30,3 +30,6 @@ Explore Nearby uses four columns from 1200px, three from 901px, two from 621px a
 Four-column nearby destination cards, compact icon-based attraction filters, destination-specific photo references and bounded build-time Wikimedia cache with attribution. Browser fallback attempts regional photos before a labeled local illustration. No claim of complete verified photo coverage until the build cache and browser image checks pass.
 
 All 15 destinations now have manually sourced, attributed direct Wikimedia references (Hiriketiya uses a labeled nearby Dickwella image). Additional exact attraction sources include Galle Clock Tower, Dutch Reformed Church, Maritime Museum, Meeran Mosque and lighthouse. Local cache availability depends on upstream responses; remaining attraction-specific coverage is not complete.
+
+### v0.6.4
+Shared single-row desktop filter toolbar across catalog, global search, driver directory and admin listing/booking filters. Compact transfer quotation fields preserve prefilled journey details. The main map uses geographic Leaflet/OpenStreetMap tiles and seeded destinations, attractions and sourced local points, with searchable synchronized list, category/destination/type/saved filters and guide/service links. No new live POI, route or supplier data. Mobile wraps within the same panel. Existing schematic itinerary diagrams remain unchanged.

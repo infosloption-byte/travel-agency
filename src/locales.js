@@ -775,5 +775,17 @@ Loading photograph…|Foto wird geladen…|Chargement de la photo…|Загру�
 Find photographs|Fotos finden|Trouver des photos|Найти фотографии
 Cropped|Zugeschnitten|Recadrée|Обрезано
 Illustrative landscape|Illustrative Landschaft|Paysage illustratif|Иллюстрация пейзажа
+Search name or location|Name oder Ort suchen|Rechercher nom ou lieu|Поиск по имени или месту
+Price (USD)|Preis (USD)|Prix (USD)|Цена (USD)
+Min|Min|Min|Мин
+Max|Max|Max|Макс
+Search drivers|Fahrer suchen|Rechercher des chauffeurs|Поиск водителей
+All languages|Alle Sprachen|Toutes les langues|Все языки
+All vehicles|Alle Fahrzeuge|Tous les véhicules|Все автомобили
+All mapped places|Alle kartierten Orte|Tous les lieux cartographiés|Все места на карте
+Search places or destinations|Orte oder Reiseziele suchen|Rechercher des lieux ou destinations|Поиск мест или направлений
+Discover Sri Lanka on the map.|Sri Lanka auf der Karte entdecken.|Découvrez le Sri Lanka sur la carte.|Откройте Шри-Ланку на карте.
+Select a place to explore.|Wählen Sie einen Ort aus.|Sélectionnez un lieu à explorer.|Выберите место для изучения.
+Explore local places|Lokale Orte erkunden|Explorer les lieux locaux|Исследуйте местные места
 `.trim().split("\n").map(r=>r.split("|"));
 export const dictionaries=Object.fromEntries(["de","fr","ru"].map((l,i)=>[l,Object.fromEntries(rows.map(r=>[r[0],r[i+1]]))]));
