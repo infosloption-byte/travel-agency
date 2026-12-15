@@ -794,5 +794,7 @@ Discover sample stays across the coast, hills and cities.|Entdecken Sie Beispiel
 Compare preview rates and request a tailored quotation.|Vergleichen Sie Beispielpreise und fordern Sie ein individuelles Angebot an.|Comparez les tarifs indicatifs et demandez un devis personnalisé.|Сравните примерные цены и запросите индивидуальное предложение.
 A journey into the highlands|Eine Reise ins Hochland|Un voyage dans les hautes terres|Путешествие в высокогорье
 Take time for Ella's viewpoints, tea-covered hills and railway scenery. Leave room for changing weather and check train schedules before you set off.|Nehmen Sie sich Zeit für Ellas Aussichtspunkte, Teehügel und Eisenbahnlandschaften. Berücksichtigen Sie Wetterwechsel und prüfen Sie die Fahrpläne vor der Abreise.|Prenez le temps de découvrir les points de vue d’Ella, les collines de thé et les paysages ferroviaires. Prévoyez les changements météo et consultez les horaires avant le départ.|Выделите время на виды Эллы, чайные холмы и железнодорожные пейзажи. Учитывайте перемены погоды и проверьте расписание поездов перед выездом.
+Plan trip|Reise planen|Planifier|План поездки
+Offers|Angebote|Offres|Предложения
 `.trim().split("\n").map(r=>r.split("|"));
 export const dictionaries=Object.fromEntries(["de","fr","ru"].map((l,i)=>[l,Object.fromEntries(rows.map(r=>[r[0],r[i+1]]))]));

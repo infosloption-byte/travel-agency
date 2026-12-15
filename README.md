@@ -36,3 +36,6 @@ Shared single-row desktop filter toolbar across catalog, global search, driver d
 
 ### v0.6.5
 Homepage benefit cards link to planning, transport, stays and offers. Homepage journal previews up to four notes in a responsive grid; the full journal remains unchanged. A one-time additive browser-local migration introduces the fourth note without overwriting existing CMS edits. New copy is available in English, German, French and Russian. No backend or booking changes.
+
+### v0.6.6
+Desktop benefit cards retain their detailed design; tablet and mobile use four compact icon-and-label links per row. Reduced the combined benefit-strip margin, padding and immediately following destination-section padding without changing later section or journal spacing. Full accessible link names retained.
