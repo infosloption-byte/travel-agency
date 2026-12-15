@@ -39,3 +39,6 @@ Homepage benefit cards link to planning, transport, stays and offers. Homepage j
 
 ### v0.6.6
 Desktop benefit cards retain their detailed design; tablet and mobile use four compact icon-and-label links per row. Reduced the combined benefit-strip margin, padding and immediately following destination-section padding without changing later section or journal spacing. Full accessible link names retained.
+
+### v0.7.0 Traveler and discovery readiness
+Three-step demo checkout, request receipt, sample profiles and companions, downloadable plain-text records and itineraries, status-based local notifications, travel information center and static SEO preview pages, sitemap, robots and llms.txt. Public preview remains noindex. No real authentication, payment, voucher, messaging or backend. New labels and travel-topic summaries have DE/FR/RU translations; full UI/editorial and exact photo coverage remain incomplete. CMS audits help identify remaining content. No supplier changes.

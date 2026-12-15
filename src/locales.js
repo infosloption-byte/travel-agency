@@ -796,5 +796,57 @@ A journey into the highlands|Eine Reise ins Hochland|Un voyage dans les hautes t
 Take time for Ella's viewpoints, tea-covered hills and railway scenery. Leave room for changing weather and check train schedules before you set off.|Nehmen Sie sich Zeit für Ellas Aussichtspunkte, Teehügel und Eisenbahnlandschaften. Berücksichtigen Sie Wetterwechsel und prüfen Sie die Fahrpläne vor der Abreise.|Prenez le temps de découvrir les points de vue d’Ella, les collines de thé et les paysages ferroviaires. Prévoyez les changements météo et consultez les horaires avant le départ.|Выделите время на виды Эллы, чайные холмы и железнодорожные пейзажи. Учитывайте перемены погоды и проверьте расписание поездов перед выездом.
 Plan trip|Reise planen|Planifier|План поездки
 Offers|Angebote|Offres|Предложения
+Continue to checkout|Zur Buchungsanfrage|Passer à la demande|Перейти к оформлению
+Traveler details|Reisedaten|Informations voyageur|Данные путешественника
+Review services|Leistungen prüfen|Vérifier les services|Проверить услуги
+Submit request|Anfrage senden|Envoyer la demande|Отправить запрос
+Travel companions|Reisebegleitung|Compagnons de voyage|Попутчики
+Travel documents|Reisedokumente|Documents de voyage|Документы поездки
+Notification center|Benachrichtigungen|Notifications|Уведомления
+Traveler profile|Reiseprofil|Profil voyageur|Профиль путешественника
+Sample traveler name|Beispielname|Nom fictif du voyageur|Имя тестового путешественника
+Sample companion name|Beispielname der Begleitung|Nom fictif du compagnon|Имя тестового попутчика
+Add companion|Begleitung hinzufügen|Ajouter un compagnon|Добавить попутчика
+Remove companion|Begleitung entfernen|Supprimer un compagnon|Удалить попутчика
+Country or region (sample)|Land oder Region (Beispiel)|Pays ou région (exemple)|Страна или регион (пример)
+Preferred language|Bevorzugte Sprache|Langue préférée|Предпочитаемый язык
+Travel preferences (sample)|Reisewünsche (Beispiel)|Préférences de voyage (exemple)|Предпочтения поездки (пример)
+Save profile|Profil speichern|Enregistrer le profil|Сохранить профиль
+Payment preference|Zahlungswunsch|Préférence de paiement|Способ оплаты
+Request now, pay after confirmation|Jetzt anfragen, nach Bestätigung bezahlen|Demander maintenant, payer après confirmation|Запрос сейчас, оплата после подтверждения
+Simulate checkout (no payment)|Buchung simulieren (keine Zahlung)|Simuler la demande (sans paiement)|Тестовое оформление (без оплаты)
+Submit demo request|Demo-Anfrage senden|Envoyer la demande fictive|Отправить тестовый запрос
+Demo request submitted.|Demo-Anfrage gesendet.|Demande fictive envoyée.|Тестовый запрос отправлен.
+Complete your trip request.|Schließen Sie Ihre Reiseanfrage ab.|Finalisez votre demande de voyage.|Завершите запрос на поездку.
+Download record|Dokument herunterladen|Télécharger le document|Скачать документ
+Booking request record|Buchungsanfrage-Dokument|Document de demande de réservation|Документ запроса бронирования
+Itinerary document|Reiseplandokument|Document d’itinéraire|Документ маршрута
+Mark all as read|Alle als gelesen markieren|Tout marquer comme lu|Отметить всё прочитанным
+Read|Gelesen|Lu|Прочитано
+Unread|Ungelesen|Non lu|Не прочитано
+No notifications yet.|Noch keine Benachrichtigungen.|Aucune notification pour le moment.|Пока нет уведомлений.
+No travel documents yet.|Noch keine Reisedokumente.|Aucun document de voyage.|Пока нет документов.
+Travel information|Reiseinformationen|Informations de voyage|Информация для путешественников
+Sri Lanka travel information.|Reiseinformationen zu Sri Lanka.|Informations pour voyager au Sri Lanka.|Информация о поездках на Шри-Ланку.
+BEFORE YOU GO|VOR DER REISE|AVANT LE DÉPART|ПЕРЕД ПОЕЗДКОЙ
+Search travel information|Reiseinformationen suchen|Rechercher des informations|Поиск информации
+Visas & entry requirements|Visa und Einreisebestimmungen|Visas et conditions d’entrée|Визы и правила въезда
+Weather & seasons|Wetter und Jahreszeiten|Météo et saisons|Погода и сезоны
+Airport & arrival|Flughafen und Ankunft|Aéroport et arrivée|Аэропорт и прибытие
+Getting around Sri Lanka|Unterwegs in Sri Lanka|Se déplacer au Sri Lanka|Транспорт на Шри-Ланке
+Health & safety|Gesundheit und Sicherheit|Santé et sécurité|Здоровье и безопасность
+Culture & responsible travel|Kultur und verantwortungsvolles Reisen|Culture et voyage responsable|Культура и ответственный туризм
+Money & practical essentials|Geld und praktische Hinweise|Argent et conseils pratiques|Деньги и практические советы
+Accessibility & family travel|Barrierefreiheit und Familienreisen|Accessibilité et voyage en famille|Доступность и семейные поездки
+Travel assistance|Reisehilfe|Assistance voyage|Помощь путешественникам
+Check entry requirements for your nationality and passport before departure. Use the official immigration and ETA portals; requirements and fees can change.|Prüfen Sie vor Abreise die Einreisebestimmungen für Ihre Staatsangehörigkeit und Ihren Reisepass. Nutzen Sie die offiziellen Einwanderungs- und ETA-Portale; Regeln und Gebühren können sich ändern.|Vérifiez les conditions d’entrée selon votre nationalité et votre passeport avant le départ. Consultez les portails officiels de l’immigration et de l’ETA ; les règles et frais peuvent changer.|Перед выездом проверьте правила въезда для вашего гражданства и паспорта. Используйте официальные порталы иммиграции и ETA; условия и сборы могут измениться.
+Plan around regional monsoons and changing local conditions. Check forecasts and warnings before beach visits, mountain hikes and long road journeys.|Planen Sie nach regionalen Monsunen und wechselnden Bedingungen. Prüfen Sie Prognosen und Warnungen vor Strandbesuchen, Bergwanderungen und langen Autofahrten.|Tenez compte des moussons régionales et des conditions locales variables. Consultez les prévisions et alertes avant la plage, les randonnées et les longs trajets.|Учитывайте региональные муссоны и меняющиеся местные условия. Проверяйте прогнозы и предупреждения перед пляжем, походами и дальними поездками.
+Confirm your arrival airport, onward transport, meeting point and baggage requirements. Allow time for immigration and airport procedures.|Bestätigen Sie Ankunftsflughafen, Weiterfahrt, Treffpunkt und Gepäckanforderungen. Planen Sie Zeit für Einreise und Flughafenabläufe ein.|Confirmez votre aéroport d’arrivée, le transport suivant, le point de rendez-vous et les besoins en bagages. Prévoyez du temps pour l’immigration et les formalités.|Уточните аэропорт прибытия, дальнейший транспорт, место встречи и требования к багажу. Оставьте время на паспортный контроль и процедуры аэропорта.
+Compare trains, buses and private transfers. Confirm schedules, actual journey times and vehicle suitability before paying.|Vergleichen Sie Züge, Busse und Privattransfers. Bestätigen Sie Fahrpläne, tatsächliche Fahrzeiten und Fahrzeugeignung vor der Zahlung.|Comparez trains, bus et transferts privés. Confirmez horaires, durées réelles et adéquation du véhicule avant de payer.|Сравните поезда, автобусы и частные трансферы. Перед оплатой уточните расписание, фактическое время в пути и пригодность транспорта.
+Review travel advice for your nationality, arrange suitable insurance and seek qualified medical advice before travel. Follow local weather warnings and safety instructions.|Prüfen Sie Reisehinweise für Ihre Staatsangehörigkeit, schließen Sie geeignete Versicherungen ab und holen Sie ärztlichen Rat ein. Beachten Sie lokale Wetterwarnungen und Sicherheitsanweisungen.|Consultez les conseils aux voyageurs pour votre nationalité, prévoyez une assurance adaptée et demandez un avis médical qualifié. Suivez les alertes météo et consignes locales.|Изучите рекомендации для вашего гражданства, оформите подходящую страховку и получите квалифицированный медицинский совет до поездки. Следуйте местным предупреждениям и правилам безопасности.
+Respect places of worship, ask about dress and photography rules, and support responsible wildlife operators. Avoid disturbing wildlife or entering restricted areas.|Respektieren Sie Gotteshäuser, erkundigen Sie sich nach Kleidungs- und Fotoregeln und wählen Sie verantwortungsvolle Wildtierveranstalter. Stören Sie keine Tiere und betreten Sie keine Sperrgebiete.|Respectez les lieux de culte, renseignez-vous sur les règles vestimentaires et photographiques et choisissez des opérateurs responsables. Ne dérangez pas la faune et évitez les zones interdites.|Уважайте места поклонения, уточняйте правила одежды и съёмки, выбирайте ответственных организаторов наблюдения за животными. Не тревожьте животных и не входите в закрытые зоны.
+Check exchange rates, card acceptance and cash needs. Confirm quoted currencies, taxes and extra fees; keep copies of your travel documents securely.|Prüfen Sie Wechselkurse, Kartenakzeptanz und Bargeldbedarf. Bestätigen Sie Währungen, Steuern und Zusatzgebühren; bewahren Sie Kopien Ihrer Reisedokumente sicher auf.|Vérifiez les taux de change, l’acceptation des cartes et vos besoins en espèces. Confirmez devises, taxes et frais ; conservez vos copies de documents en sécurité.|Проверьте курсы обмена, приём карт и необходимость наличных. Уточните валюту, налоги и доплаты; храните копии документов безопасно.
+Confirm step-free access, child seats, dietary needs, facilities and suitable walking distances directly with accommodation and transport providers.|Klären Sie stufenlosen Zugang, Kindersitze, Ernährung, Ausstattung und geeignete Gehstrecken direkt mit Unterkunft und Transportanbieter.|Confirmez l’accès sans marches, les sièges enfants, les besoins alimentaires, les équipements et les distances à pied auprès des prestataires.|Уточняйте безбарьерный доступ, детские кресла, питание, удобства и подходящие пешие расстояния непосредственно у поставщиков жилья и транспорта.
+Sri Lanka Tourism provides tourist information through its 1912 hotline. For emergencies use the appropriate local emergency service and follow official advice.|Sri Lanka Tourism bietet Auskünfte über die Hotline 1912. Nutzen Sie in Notfällen den zuständigen örtlichen Notdienst und folgen Sie offiziellen Hinweisen.|Sri Lanka Tourism fournit des informations au 1912. En cas d’urgence, utilisez le service local approprié et suivez les conseils officiels.|Sri Lanka Tourism предоставляет туристическую информацию по номеру 1912. В экстренных случаях обращайтесь в соответствующую местную службу и следуйте официальным рекомендациям.
 `.trim().split("\n").map(r=>r.split("|"));
 export const dictionaries=Object.fromEntries(["de","fr","ru"].map((l,i)=>[l,Object.fromEntries(rows.map(r=>[r[0],r[i+1]]))]));

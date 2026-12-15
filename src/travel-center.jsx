@@ -1,0 +1,9 @@
+/** @jsx atlasElement */
+import React,{useState} from "react";
+import {Link} from "react-router-dom";
+import {Globe,Sun,Plane,TrainFront,ShieldCheck,Landmark,Wallet,Users,Info,ExternalLink} from "lucide-react";
+import {atlasElement,localize} from "./i18n.js";
+import {travelTopics} from "./travel-info.js";
+import {FilterBar,FilterSearch} from "./filter-bar.jsx";
+const icons=[Globe,Sun,Plane,TrainFront,ShieldCheck,Landmark,Wallet,Users,Info];
+export function TravelCenter(){const [q,setQ]=useState("");const topics=travelTopics.filter(t=>[t.title,t.body,localize(t.title),localize(t.body)].join(" ").toLowerCase().includes(q.toLowerCase().trim()));return <main className="container inner"><div className="pageintro"><span className="eyebrow">BEFORE YOU GO</span><h1>Sri Lanka travel information.</h1><p>Practical guidance and official resources for planning your island journey.</p></div><FilterBar><FilterSearch placeholder="Search travel information" value={q} onChange={setQ}/><button className="btn outline small" onClick={()=>setQ("")}>Reset filters</button></FilterBar><p className="notice">General planning guidance, not live travel advice. Check official sources before departure.</p><div className="travel-info-grid">{topics.map(t=>{const Icon=icons[travelTopics.indexOf(t)];return <article className="panel" key={t.key}><div className="travel-card-icon"><Icon size={24}/></div><h3>{t.title}</h3><p>{t.body}</p>{t.links.map(([label,url])=><a key={url} href={url} target="_blank" rel="noreferrer" className="textlink">{label} <ExternalLink size={14}/></a>)}</article>})}</div>{!topics.length&&<div className="empty">No matching travel information.</div>}<div className="panel"><h2>Ready to plan?</h2><Link to="/planner" className="btn dark">Plan my trip</Link> <Link to="/destinations" className="btn outline">Explore destinations</Link></div></main>}
