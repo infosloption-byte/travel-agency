@@ -346,5 +346,35 @@ export const readinessRows=[
     "Browserspeicher nicht verfügbar. Änderungen werden möglicherweise nicht gespeichert.",
     "Stockage du navigateur indisponible. Les modifications peuvent ne pas être conservées.",
     "Хранилище браузера недоступно. Изменения могут не сохраниться."
+  ],
+  [
+    "Your saved demo data has not been cleared. Reload the page or return to the homepage.",
+    "Ihre gespeicherten Demodaten wurden nicht gelöscht. Laden Sie die Seite neu oder kehren Sie zur Startseite zurück.",
+    "Vos données fictives enregistrées n’ont pas été effacées. Rechargez la page ou revenez à l’accueil.",
+    "Ваши сохранённые тестовые данные не удалены. Перезагрузите страницу или вернитесь на главную."
+  ],
+  [
+    "Photo manifest unavailable. Reload the page to retry.",
+    "Fotokatalog nicht verfügbar. Laden Sie die Seite neu.",
+    "Catalogue photo indisponible. Rechargez la page pour réessayer.",
+    "Каталог фотографий недоступен. Перезагрузите страницу."
+  ],
+  [
+    "No matching photographs.",
+    "Keine passenden Fotos.",
+    "Aucune photo correspondante.",
+    "Нет подходящих фотографий."
+  ],
+  [
+    "Search photographs",
+    "Fotos suchen",
+    "Rechercher des photos",
+    "Поиск фотографий"
+  ],
+  [
+    "Photograph source",
+    "Fotoquelle",
+    "Source de la photo",
+    "Источник фотографии"
   ]
 ];

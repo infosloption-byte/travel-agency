@@ -53,3 +53,6 @@ Added 60 source-matched guide overview, history, visit and tips translations per
 
 ### v0.8.2
 Photo candidate and cache hardening; retained Pidurangala source; translated validation/empty-state/SEO strings; storage resilience and static link audit. Browser audit workflow and backend integration handover in docs/. Exact image coverage, human linguistic review and browser audit findings must be checked separately. Supplier/backend not implemented.
+
+### v0.8.3
+Frontend only: route error recovery, searchable CMS photo status audit, per-place coverage and unresolved names in quality report, photo manifest retry and improved browser audit startup diagnostics. Two exact source gaps remain unless verified images are acquired. No backend or supplier code.

@@ -1,0 +1,4 @@
+import {guides} from "./destination-data.js";import {enrichGuide} from "./editorial.js";import {mediaReference} from "./attraction-media.js";import {destKey,referenceKey} from "./photo-catalog.js";
+export function mediaRows(overrides={}){return Object.entries(guides).flatMap(([name,g])=>[{name,region:name,key:destKey(name),id:null},...enrichGuide(name,g,overrides[name]).places.map(p=>({name:p.name,region:name,id:p.id,key:referenceKey(mediaReference(p)),custom:!!p.photoFile}))])}
+export function photoStatus(row,manifest){const p=manifest?.[row.key];if(!p)return "missing";if(p.regional)return "regional";return p.src?.startsWith("/media/")&&p.downloadVerified===true?"exact-local":"external"}
+export function photoSummary(rows,manifest){const counts={"exact-local":0,regional:0,external:0,missing:0};for(const row of rows)counts[photoStatus(row,manifest)]++;return counts}
