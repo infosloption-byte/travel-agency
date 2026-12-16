@@ -2,7 +2,7 @@
 // Broad regional sources are explicitly identified; they are not exact attraction images.
 export const photoCandidates={
   "hir-beach":"Beach sri lanka.jpg",
-  "gal-flag": "Flag bastion.jpg",
+  "gal-flag": "20160129 Sri Lanka 4218 Galle sRGB (25468814050).jpg",
   "kan-garden": "Peradeniya botanical garden LK.jpg",
   "kan-tea": "Kandy Tea Museum.jpg",
   "ell-tea": "Ella, Sri Lanka, Ella rock.jpg",

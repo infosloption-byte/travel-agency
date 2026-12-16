@@ -7,7 +7,7 @@ import {destinationsMedia,curatedPhotos,destKey,referenceKey} from "../src/photo
 const out=new URL("../public/media/",import.meta.url);await mkdir(out,{recursive:true});
 const prior=JSON.parse(await readFile(new URL("./previous-manifest.json",import.meta.url),"utf8"));const previous=Object.fromEntries(Object.values(prior).filter(p=>p.src?.startsWith("/media/")&&p.remote).map(p=>[p.remote,p.src]));
 for(const [file,author,license,small] of JSON.parse(await readFile(new URL("./approved-photo-sources.json",import.meta.url),"utf8"))){const n=file.replaceAll(" ","_"),hash=createHash("md5").update(n).digest("hex"),path=hash[0]+"/"+hash.slice(0,2)+"/"+encodeURIComponent(n),original="https://upload.wikimedia.org/wikipedia/commons/"+path;curatedPhotos[file]={file,author,license,licenseUrl:"https://creativecommons.org/licenses/"+(license.includes("BY-SA")?"by-sa":"by")+"/"+license.split(" ").at(-1)+"/",source:commonsFileUrl(file),src:small?original:"https://upload.wikimedia.org/wikipedia/commons/thumb/"+path+"/960px-"+encodeURIComponent(n),original:small?original:undefined}}
-const manifest={};const deadline=Date.now()+110000;
+const manifest={};const deadline=Date.now()+125000;
 const refs=new Map(Object.entries(destinationsMedia).map(([n,r])=>[destKey(n),r]));
 for(const [name,g] of Object.entries(guides))for(const p of enrichGuide(name,g).places){const r=mediaReference(p);if(r)refs.set(referenceKey(r),r)}
 const headers={"User-Agent":"IslandAtlasTravelPreview/0.6.3 (https://github.com/infosloption-byte/travel-agency; Wikimedia image attribution cache)"};
