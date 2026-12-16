@@ -1,0 +1,5 @@
+/* Keep keyboard targets visible below the sticky navigation. */
+#main-content,main [id]{scroll-margin-top:calc(var(--atlas-header-height,100px) + 16px)}
+:where(a,button,input,textarea,select,[tabindex]):focus-visible{outline:3px solid #a25818;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media(max-width:640px){.guide-anchors a,.guide-source,.footer-prefs button{min-height:44px;display:inline-flex;align-items:center}.footer-prefs{flex-wrap:wrap}}

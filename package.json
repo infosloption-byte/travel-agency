@@ -1,11 +1,11 @@
 {
   "name": "island-atlas",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/cache-photos.mjs && vite build && node scripts/build-seo.mjs",
+    "build": "node scripts/cache-photos.mjs && vite build && node scripts/build-seo.mjs && node scripts/audit-build.mjs",
     "preview": "vite preview",
     "test": "node --test src/*.test.js"
   },

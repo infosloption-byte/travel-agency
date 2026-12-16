@@ -1,3 +1,4 @@
+import {verifiedPhotos} from "./verified-photo-seeds.js";
 // Destination-specific references: never reuse Galle lighthouse as Unawatuna.
 export const destinationsMedia={
 "Galle":{file:"Galle Fort with Clock Tower.jpg"},
@@ -18,6 +19,7 @@ export const destinationsMedia={
 };
 const asset=(file,src,author,license,licenseUrl)=>({file,src,author,license,licenseUrl,source:"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(file.replaceAll(" ","_"))});
 export const curatedPhotos={
+...verifiedPhotos,
 "Galle Fort with Clock Tower.jpg":asset("Galle Fort with Clock Tower.jpg","https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Galle_Fort_with_Clock_Tower.jpg/960px-Galle_Fort_with_Clock_Tower.jpg","Sylvia Berger","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/"),
 "Galle-Clock Tower (1).jpg":asset("Galle-Clock Tower (1).jpg","https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Galle-Clock_Tower_(1).jpg/960px-Galle-Clock_Tower_(1).jpg","Ji-Elle","CC BY-SA 3.0","https://creativecommons.org/licenses/by-sa/3.0/"),
 "Groote Kerk Galle.jpg":asset("Groote Kerk Galle.jpg","https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Groote_Kerk_Galle.jpg/960px-Groote_Kerk_Galle.jpg","PhilipNalangan","CC BY 4.0","https://creativecommons.org/licenses/by/4.0/"),
