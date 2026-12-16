@@ -1,0 +1,548 @@
+{
+  "destination:Unawatuna": {
+    "file": "Unawatuna Beach.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Unawatuna_Beach.jpg/640px-Unawatuna_Beach.jpg",
+    "author": "Kondephy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Unawatuna_Beach.jpg",
+    "regional": false
+  },
+  "destination:Mirissa": {
+    "file": "Mirissa Beach.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Mirissa_Beach.jpg/640px-Mirissa_Beach.jpg",
+    "author": "Dan arndt",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mirissa_Beach.jpg",
+    "regional": false
+  },
+  "destination:Bentota": {
+    "file": "Sri Lanka, Bentota, beach (1).JPG",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Sri_Lanka%2C_Bentota%2C_beach_%281%29.JPG/640px-Sri_Lanka%2C_Bentota%2C_beach_%281%29.JPG",
+    "author": "Vincent van Zeijst",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka%2C_Bentota%2C_beach_(1).JPG",
+    "regional": false
+  },
+  "destination:Tangalle": {
+    "file": "Tangalle Beach.jpg",
+    "src": "/media/e0456aa6e8561fcdba1a.jpg",
+    "author": "Dilantha Lokugeeganage",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Tangalle_Beach.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Tangalle_Beach.jpg/960px-Tangalle_Beach.jpg",
+    "regional": false
+  },
+  "destination:Colombo": {
+    "file": "ColomboBeachSriLanka.jpg",
+    "src": "/media/44561c115f164697fe1d.jpg",
+    "author": "Rehman Abubakr",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:ColomboBeachSriLanka.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/ColomboBeachSriLanka.jpg/960px-ColomboBeachSriLanka.jpg",
+    "regional": false
+  },
+  "destination:Trincomalee": {
+    "file": "Nilaveli Beach.jpg",
+    "src": "/media/45cc762138fc626f3592.jpg",
+    "author": "Dulakshi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nilaveli_Beach.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Nilaveli_Beach.jpg/960px-Nilaveli_Beach.jpg",
+    "regional": false
+  },
+  "destination:Negombo": {
+    "file": "Negombo Beach.jpg",
+    "src": "/media/93d3ad38170878234647.jpg",
+    "author": "Uthpala97",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Negombo_Beach.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Negombo_Beach.jpg/960px-Negombo_Beach.jpg",
+    "regional": false
+  },
+  "destination:Galle": {
+    "file": "Galle Fort with Clock Tower.jpg",
+    "src": "/media/503cea4fbd7191bdaa57.jpg",
+    "author": "Sylvia Berger",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Galle_Fort_with_Clock_Tower.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Galle_Fort_with_Clock_Tower.jpg/960px-Galle_Fort_with_Clock_Tower.jpg",
+    "regional": false
+  },
+  "file:Unawatuna Beach.jpg": {
+    "file": "Unawatuna Beach.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Unawatuna_Beach.jpg/640px-Unawatuna_Beach.jpg",
+    "author": "Kondephy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Unawatuna_Beach.jpg",
+    "regional": false
+  },
+  "destination:Nuwara Eliya": {
+    "file": "Gregory lake.png",
+    "src": "/media/cdd43f64873394b0336d.png",
+    "author": "Pjohoofanasterix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Gregory_lake.png",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/34/Gregory_lake.png",
+    "regional": false
+  },
+  "destination:Sigiriya": {
+    "file": "Sigiriya lion rock aerial (29448590113).jpg",
+    "src": "/media/52cdf6ec1c52a683421a.jpg",
+    "author": "dronepicr",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sigiriya_lion_rock_aerial_(29448590113).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Sigiriya_lion_rock_aerial_(29448590113).jpg/960px-Sigiriya_lion_rock_aerial_(29448590113).jpg",
+    "regional": false
+  },
+  "destination:Hiriketiya": {
+    "file": "Dickwella beach.jpg",
+    "src": "/media/541b5c3019d179866744.jpg",
+    "author": "Shamilapathirana",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Dickwella_beach.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Dickwella_beach.jpg/960px-Dickwella_beach.jpg",
+    "regional": true
+  },
+  "destination:Ella": {
+    "file": "Nine arch Sri Lanka.jpg",
+    "src": "/media/29d9114b3b06c7a69c77.jpg",
+    "author": "Janith Pramuditha",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nine_arch_Sri_Lanka.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Nine_arch_Sri_Lanka.jpg/960px-Nine_arch_Sri_Lanka.jpg",
+    "regional": false
+  },
+  "destination:Yala": {
+    "file": "An Elephant in Yala National Park, Sri Lanka.jpg",
+    "src": "/media/6cae5df6b4ac185641aa.jpg",
+    "author": "Richard Mortel",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:An_Elephant_in_Yala_National_Park%2C_Sri_Lanka.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/An_Elephant_in_Yala_National_Park%2C_Sri_Lanka.jpg/960px-An_Elephant_in_Yala_National_Park%2C_Sri_Lanka.jpg",
+    "regional": false
+  },
+  "destination:Kandy": {
+    "file": "The Kandy lake.jpg",
+    "src": "/media/c85f3562dd0e7bb8d237.jpg",
+    "author": "Sleepyartz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Kandy_lake.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/The_Kandy_lake.jpg/960px-The_Kandy_lake.jpg",
+    "regional": false
+  },
+  "destination:Hatton": {
+    "file": "The Maussakelle Reservoir, Hatton, Sri lanka.jpg",
+    "src": "/media/64b399ffe151592e4e7e.jpg",
+    "author": "DSemini",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Maussakelle_Reservoir%2C_Hatton%2C_Sri_lanka.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/The_Maussakelle_Reservoir%2C_Hatton%2C_Sri_lanka.jpg/960px-The_Maussakelle_Reservoir%2C_Hatton%2C_Sri_lanka.jpg",
+    "regional": false
+  },
+  "file:Galle Fort with Clock Tower.jpg": {
+    "file": "Galle Fort with Clock Tower.jpg",
+    "src": "/media/503cea4fbd7191bdaa57.jpg",
+    "author": "Sylvia Berger",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Galle_Fort_with_Clock_Tower.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Galle_Fort_with_Clock_Tower.jpg/960px-Galle_Fort_with_Clock_Tower.jpg",
+    "regional": false
+  },
+  "file:ColomboBeachSriLanka.jpg": {
+    "file": "ColomboBeachSriLanka.jpg",
+    "src": "/media/44561c115f164697fe1d.jpg",
+    "author": "Rehman Abubakr",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:ColomboBeachSriLanka.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/ColomboBeachSriLanka.jpg/960px-ColomboBeachSriLanka.jpg",
+    "regional": false
+  },
+  "file:Jungle Beach, Unawatuna, Sri Lanka.jpg": {
+    "file": "Jungle Beach, Unawatuna, Sri Lanka.jpg",
+    "author": "Hirushini",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Jungle_Beach%2C_Unawatuna%2C_Sri_Lanka.jpg",
+    "src": "/media/8fedd6628873b2190289.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Jungle_Beach%2C_Unawatuna%2C_Sri_Lanka.jpg/960px-Jungle_Beach%2C_Unawatuna%2C_Sri_Lanka.jpg",
+    "regional": false
+  },
+  "file:Colombo National Museum Sri Lanka.JPG": {
+    "file": "Colombo National Museum Sri Lanka.JPG",
+    "author": "Hasindu2008",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Colombo_National_Museum_Sri_Lanka.JPG",
+    "src": "/media/c7307ee6bc832a532116.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Colombo_National_Museum_Sri_Lanka.JPG/960px-Colombo_National_Museum_Sri_Lanka.JPG",
+    "regional": false
+  },
+  "file:White sands of Dalawella.jpg": {
+    "file": "White sands of Dalawella.jpg",
+    "author": "Umeshani Wickramanayake",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:White_sands_of_Dalawella.jpg",
+    "src": "/media/57cc9972fe11ad9b99fa.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/White_sands_of_Dalawella.jpg/960px-White_sands_of_Dalawella.jpg",
+    "regional": false
+  },
+  "file:Peace pagoda -Sri Lanka.jpg": {
+    "file": "Peace pagoda -Sri Lanka.jpg",
+    "author": "Dasun tharanga senanayaka",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Peace_pagoda_-Sri_Lanka.jpg",
+    "src": "/media/ca6c07f35a91433b59af.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Peace_pagoda_-Sri_Lanka.jpg/960px-Peace_pagoda_-Sri_Lanka.jpg",
+    "regional": false
+  },
+  "file:Pettah, Colombo.jpg": {
+    "file": "Pettah, Colombo.jpg",
+    "author": "Milei.vencel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Pettah%2C_Colombo.jpg",
+    "src": "/media/f4432757c7f8521d3996.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Pettah%2C_Colombo.jpg/960px-Pettah%2C_Colombo.jpg",
+    "regional": true
+  },
+  "file:Gangaramaya Temple Colombo Srilanka.jpg": {
+    "file": "Gangaramaya Temple Colombo Srilanka.jpg",
+    "author": "Ganiarachchi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Gangaramaya_Temple_Colombo_Srilanka.jpg",
+    "src": "/media/8d1e3b0b4be77445c145.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Gangaramaya_Temple_Colombo_Srilanka.jpg/960px-Gangaramaya_Temple_Colombo_Srilanka.jpg",
+    "regional": false
+  },
+  "file:Galle International Stadium.jpg": {
+    "file": "Galle International Stadium.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Galle_International_Stadium.jpg/640px-Galle_International_Stadium.jpg",
+    "author": "Rudolph.A.furtado",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Galle_International_Stadium.jpg",
+    "regional": false
+  },
+  "file:Maritime Museum Galle.jpg": {
+    "file": "Maritime Museum Galle.jpg",
+    "src": "/media/c3c5a5dac44385822918.jpg",
+    "author": "PhilipNalangan",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Maritime_Museum_Galle.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Maritime_Museum_Galle.jpg/960px-Maritime_Museum_Galle.jpg",
+    "regional": false
+  },
+  "file:Meeran Mosque, Galle Fort 0740.jpg": {
+    "file": "Meeran Mosque, Galle Fort 0740.jpg",
+    "src": "/media/450160498c0210b093f4.jpg",
+    "author": "G41rn8",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Meeran_Mosque%2C_Galle_Fort_0740.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Meeran_Mosque%2C_Galle_Fort_0740.jpg/960px-Meeran_Mosque%2C_Galle_Fort_0740.jpg",
+    "regional": false
+  },
+  "file:Galle-Clock Tower (1).jpg": {
+    "file": "Galle-Clock Tower (1).jpg",
+    "src": "/media/87d76597c7d38b28e1a1.jpg",
+    "author": "Ji-Elle",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Galle-Clock_Tower_(1).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Galle-Clock_Tower_(1).jpg/960px-Galle-Clock_Tower_(1).jpg",
+    "regional": false
+  },
+  "file:Independence Commemoration Hall.jpg": {
+    "file": "Independence Commemoration Hall.jpg",
+    "author": "Charaka Ranasinghe",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Independence_Commemoration_Hall.jpg",
+    "src": "/media/9bb0e320a377bba02a5d.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Independence_Commemoration_Hall.jpg/960px-Independence_Commemoration_Hall.jpg",
+    "regional": false
+  },
+  "file:Lighthouse Galle, Sri Lanka.jpg": {
+    "file": "Lighthouse Galle, Sri Lanka.jpg",
+    "src": "/media/9676014ceac14c9c60af.jpg",
+    "author": "Samal Nadeeshan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Lighthouse_Galle%2C_Sri_Lanka.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Lighthouse_Galle%2C_Sri_Lanka.jpg/960px-Lighthouse_Galle%2C_Sri_Lanka.jpg",
+    "regional": false
+  },
+  "file:Groote Kerk Galle.jpg": {
+    "file": "Groote Kerk Galle.jpg",
+    "src": "/media/ba972c074b9940d559cb.jpg",
+    "author": "PhilipNalangan",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Groote_Kerk_Galle.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Groote_Kerk_Galle.jpg/960px-Groote_Kerk_Galle.jpg",
+    "regional": false
+  },
+  "file:Viharamahadevi Park.jpg": {
+    "file": "Viharamahadevi Park.jpg",
+    "author": "Honeplus",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Viharamahadevi_Park.jpg",
+    "src": "/media/add9d3c621088d0bc14c.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Viharamahadevi_Park.jpg/960px-Viharamahadevi_Park.jpg",
+    "regional": false
+  },
+  "file:Sigiriya lion rock aerial (29448590113).jpg": {
+    "file": "Sigiriya lion rock aerial (29448590113).jpg",
+    "src": "/media/52cdf6ec1c52a683421a.jpg",
+    "author": "dronepicr",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sigiriya_lion_rock_aerial_(29448590113).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Sigiriya_lion_rock_aerial_(29448590113).jpg/960px-Sigiriya_lion_rock_aerial_(29448590113).jpg",
+    "regional": false
+  },
+  "file:The Kandy lake.jpg": {
+    "file": "The Kandy lake.jpg",
+    "src": "/media/c85f3562dd0e7bb8d237.jpg",
+    "author": "Sleepyartz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Kandy_lake.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/The_Kandy_lake.jpg/960px-The_Kandy_lake.jpg",
+    "regional": false
+  },
+  "file:Nine arch Sri Lanka.jpg": {
+    "file": "Nine arch Sri Lanka.jpg",
+    "src": "/media/29d9114b3b06c7a69c77.jpg",
+    "author": "Janith Pramuditha",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nine_arch_Sri_Lanka.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Nine_arch_Sri_Lanka.jpg/960px-Nine_arch_Sri_Lanka.jpg",
+    "regional": false
+  },
+  "file:Temple of tooth sri lanka.jpg": {
+    "file": "Temple of tooth sri lanka.jpg",
+    "author": "Yasith bagya",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Temple_of_tooth_sri_lanka.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Temple_of_tooth_sri_lanka.jpg/960px-Temple_of_tooth_sri_lanka.jpg",
+    "regional": false
+  },
+  "file:Ravana falls.jpg": {
+    "file": "Ravana falls.jpg",
+    "author": "Pamuditha2000",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ravana_falls.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Ravana_falls.jpg/960px-Ravana_falls.jpg",
+    "regional": false
+  },
+  "file:Little Adams Peak, Sri Lanka.jpg": {
+    "file": "Little Adams Peak, Sri Lanka.jpg",
+    "author": "Mohamed Aabid Ali",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Little_Adams_Peak%2C_Sri_Lanka.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Little_Adams_Peak%2C_Sri_Lanka.jpg/960px-Little_Adams_Peak%2C_Sri_Lanka.jpg",
+    "regional": false
+  },
+  "file:Dambulla cave tmple.jpg": {
+    "file": "Dambulla cave tmple.jpg",
+    "author": "Leelack619",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Dambulla_cave_tmple.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Dambulla_cave_tmple.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Dambulla_cave_tmple.jpg",
+    "regional": false
+  },
+  "file:Pidurangala Rock.jpg": {
+    "file": "Pidurangala Rock.jpg",
+    "author": "Aquinas Silva",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Pidurangala_Rock.jpg",
+    "src": "/media/c5ec11b15c6fa8aeabdb.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Pidurangala_Rock.jpg/960px-Pidurangala_Rock.jpg",
+    "regional": false
+  },
+  "file:Negombo Beach.jpg": {
+    "file": "Negombo Beach.jpg",
+    "src": "/media/93d3ad38170878234647.jpg",
+    "author": "Uthpala97",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Negombo_Beach.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Negombo_Beach.jpg/960px-Negombo_Beach.jpg",
+    "regional": false
+  },
+  "file:Sri Lanka, Bentota, beach (1).JPG": {
+    "file": "Sri Lanka, Bentota, beach (1).JPG",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Sri_Lanka%2C_Bentota%2C_beach_%281%29.JPG/640px-Sri_Lanka%2C_Bentota%2C_beach_%281%29.JPG",
+    "author": "Vincent van Zeijst",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sri_Lanka%2C_Bentota%2C_beach_(1).JPG",
+    "regional": false
+  },
+  "file:Nilaveli Beach.jpg": {
+    "file": "Nilaveli Beach.jpg",
+    "src": "/media/45cc762138fc626f3592.jpg",
+    "author": "Dulakshi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nilaveli_Beach.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Nilaveli_Beach.jpg/960px-Nilaveli_Beach.jpg",
+    "regional": false
+  },
+  "file:Mirissa Beach.jpg": {
+    "file": "Mirissa Beach.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Mirissa_Beach.jpg/640px-Mirissa_Beach.jpg",
+    "author": "Dan arndt",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mirissa_Beach.jpg",
+    "regional": false
+  },
+  "file:Lunuganga Garden, Bentota, Sri Lanka.jpg": {
+    "file": "Lunuganga Garden, Bentota, Sri Lanka.jpg",
+    "author": "Kingsleyceylon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Lunuganga_Garden%2C_Bentota%2C_Sri_Lanka.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Lunuganga_Garden%2C_Bentota%2C_Sri_Lanka.jpg/960px-Lunuganga_Garden%2C_Bentota%2C_Sri_Lanka.jpg",
+    "regional": false
+  },
+  "file:Fort Frederick Trincomalee, Sri Lanka.jpg": {
+    "file": "Fort Frederick Trincomalee, Sri Lanka.jpg",
+    "author": "Kinjazzz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Fort_Frederick_Trincomalee%2C_Sri_Lanka.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Fort_Frederick_Trincomalee%2C_Sri_Lanka.jpg/960px-Fort_Frederick_Trincomalee%2C_Sri_Lanka.jpg",
+    "regional": false
+  },
+  "file:Negombo, Lagoon, 2025-08 CN-01.jpg": {
+    "file": "Negombo, Lagoon, 2025-08 CN-01.jpg",
+    "author": "Steffen Schmitz (Carschten)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Negombo%2C_Lagoon%2C_2025-08_CN-01.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Negombo%2C_Lagoon%2C_2025-08_CN-01.jpg/960px-Negombo%2C_Lagoon%2C_2025-08_CN-01.jpg",
+    "regional": false
+  },
+  "file:Koneswaram Temple.jpg": {
+    "file": "Koneswaram Temple.jpg",
+    "author": "Dulakshi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Koneswaram_Temple.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Koneswaram_Temple.jpg/960px-Koneswaram_Temple.jpg",
+    "regional": false
+  },
+  "file:Tangalle Beach.jpg": {
+    "file": "Tangalle Beach.jpg",
+    "src": "/media/e0456aa6e8561fcdba1a.jpg",
+    "author": "Dilantha Lokugeeganage",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Tangalle_Beach.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Tangalle_Beach.jpg/960px-Tangalle_Beach.jpg",
+    "regional": false
+  },
+  "file:Dickwella beach.jpg": {
+    "file": "Dickwella beach.jpg",
+    "src": "/media/541b5c3019d179866744.jpg",
+    "author": "Shamilapathirana",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Dickwella_beach.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Dickwella_beach.jpg/960px-Dickwella_beach.jpg",
+    "regional": false
+  },
+  "file:Gregory lake.png": {
+    "file": "Gregory lake.png",
+    "src": "/media/cdd43f64873394b0336d.png",
+    "author": "Pjohoofanasterix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Gregory_lake.png",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/34/Gregory_lake.png",
+    "regional": false
+  },
+  "file:Coconut Tree Hill.jpg": {
+    "file": "Coconut Tree Hill.jpg",
+    "author": "Briandemel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Coconut_Tree_Hill.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Coconut_Tree_Hill.jpg/960px-Coconut_Tree_Hill.jpg",
+    "regional": false
+  },
+  "file:Devon Water fall in Sri Lanka.jpg": {
+    "file": "Devon Water fall in Sri Lanka.jpg",
+    "author": "Charles R. Benedict",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Devon_Water_fall_in_Sri_Lanka.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Devon_Water_fall_in_Sri_Lanka.jpg/960px-Devon_Water_fall_in_Sri_Lanka.jpg",
+    "regional": false
+  },
+  "file:Wewurukannala Vihara, Sri Lanka.jpg": {
+    "file": "Wewurukannala Vihara, Sri Lanka.jpg",
+    "author": "Milei.vencel",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Wewurukannala_Vihara%2C_Sri_Lanka.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Wewurukannala_Vihara%2C_Sri_Lanka.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/51/Wewurukannala_Vihara%2C_Sri_Lanka.jpg",
+    "regional": false
+  },
+  "article:Mulkirigala Raja Maha Vihara": {
+    "file": "Mulkirigala.jpg",
+    "src": "/media/9c7baef49a473a4641f8.jpg",
+    "author": "Sharada deshan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mulkirigala.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/25/Mulkirigala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/25/Mulkirigala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "regional": false
+  },
+  "article:Hakgala Botanical Garden": {
+    "file": "Hakgala_Botanical_Garden.jpg",
+    "src": "/media/f03af746389ae29d602e.jpg",
+    "author": "Own work of Buddhika Mawella",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hakgala%20Botanical%20Garden.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/37/Hakgala_Botanical_Garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/37/Hakgala_Botanical_Garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "regional": false
+  }
+}

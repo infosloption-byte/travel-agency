@@ -1,13 +1,14 @@
 {
   "name": "island-atlas",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "node scripts/cache-photos.mjs && vite build && node scripts/build-seo.mjs && node scripts/audit-build.mjs",
     "preview": "vite preview",
-    "test": "node --test src/*.test.js"
+    "test": "node --test src/*.test.js",
+    "audit:browser": "node scripts/browser-audit.mjs"
   },
   "dependencies": {
     "react": "19.1.1",

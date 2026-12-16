@@ -50,3 +50,6 @@ Compact traveler account headings; removed duplicate panel titles. Header and fo
 Branded browser-generated PDF sample records (no valid vouchers or payments); dashboard metrics, next trip and upcoming service lists; persistent local notification history and preferences; nine detailed travel topics translated in four languages, language-specific topic URLs and hreflang, breadcrumb/Article schema and llms-full.txt. Public preview remains noindex. Other multilingual editorial/UI coverage and exact authentic photograph coverage remain incomplete. Improved photo fallback/caching, lazy page and PDF imports, skip link and image decoding. No supplier or backend changes. Browser acceptance and accessibility/performance audits still required.
 
 Added 60 source-matched guide overview, history, visit and tips translations per language. This does not yet cover all long editorial stories, attractions, listings, runtime messages or PDF labels.
+
+### v0.8.2
+Photo candidate and cache hardening; retained Pidurangala source; translated validation/empty-state/SEO strings; storage resilience and static link audit. Browser audit workflow and backend integration handover in docs/. Exact image coverage, human linguistic review and browser audit findings must be checked separately. Supplier/backend not implemented.
