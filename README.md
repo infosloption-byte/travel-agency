@@ -56,3 +56,6 @@ Photo candidate and cache hardening; retained Pidurangala source; translated val
 
 ### v0.8.3
 Frontend only: route error recovery, searchable CMS photo status audit, per-place coverage and unresolved names in quality report, photo manifest retry and improved browser audit startup diagnostics. Two exact source gaps remain unless verified images are acquired. No backend or supplier code.
+
+### v0.8.4 — advanced accommodation
+Hotel detail includes room types, explicit occupancy/quantity, four meal plans, date-based sample stock, facilities, comparison of up to four hotels, regional gallery and illustrative room layouts, local admin gallery upload, booking policies and nearby links. Room configuration and USD cents estimates flow through cart, quotes, checkout, account/admin and voucher downloads. Legacy hotel cart lines/bundles keep the original pricing rule; sample stock is validated across overlapping explicit room cart lines, not real bookings or holds. Admin > Hotels > Manage rooms saves browser-local configuration. No supplier portal, backend, actual inventory or payment. Gallery images are not verified property photos; uploaded images are user-provided. Review browser acceptance and existing accessibility audit separately.
