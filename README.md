@@ -68,3 +68,6 @@ Hotel/vehicle comparison moves to a non-modal right-hand drawer with compact/max
 
 ### v0.8.5+ui.2
 Branded pre-React boot screen and lazy-route skeleton; static SEO content remains available without JS or after startup timeout. Compact comparison headers, aligned columns and quick add actions; shared hotel/vehicle booking forms in modal; tours, activities and bundles quick cart forms. Destination guides are separately stored planning-only cart entries, never bookable or included in totals. No backend or supplier changes.
+
+### v0.8.5+ui.3
+Vehicle images: six category reference photos with Commons attribution cached at build time; bundled category-specific SVG fallback for every category. Shared listing, comparison, detail and cart media, prioritizing authorized admin uploads. Reference photos do not identify actual fleet vehicles. Existing attraction manifest is unchanged.

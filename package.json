@@ -1,11 +1,11 @@
 {
   "name": "island-atlas",
-  "version": "0.8.5+ui.2",
+  "version": "0.8.5+ui.3",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/cache-photos.mjs && vite build && node scripts/build-seo.mjs && node scripts/audit-build.mjs",
+    "build": "node scripts/cache-vehicles.mjs && node scripts/cache-photos.mjs && vite build && node scripts/build-seo.mjs && node scripts/audit-build.mjs",
     "preview": "vite preview",
     "test": "node --test src/*.test.js",
     "audit:browser": "node scripts/browser-audit.mjs"
