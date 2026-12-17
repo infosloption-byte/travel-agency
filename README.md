@@ -65,3 +65,6 @@ Six configurable categories and rental modes, vehicle specification/gallery, pas
 
 ### v0.8.5+ui.1 (frontend UI refinement)
 Hotel/vehicle comparison moves to a non-modal right-hand drawer with compact/maximized/minimized states and intact selections. Header notifications open a modal right-side drawer using shared notification history/preferences/read state; signed-out visitors see a sign-in prompt. Account icon opens a responsive dropdown with traveler links and demo sign-in/sign-out. Fixed a pre-existing global search reference to undefined catalog comparison state. No backend or supplier changes.
+
+### v0.8.5+ui.2
+Branded pre-React boot screen and lazy-route skeleton; static SEO content remains available without JS or after startup timeout. Compact comparison headers, aligned columns and quick add actions; shared hotel/vehicle booking forms in modal; tours, activities and bundles quick cart forms. Destination guides are separately stored planning-only cart entries, never bookable or included in totals. No backend or supplier changes.

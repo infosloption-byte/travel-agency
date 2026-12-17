@@ -1,6 +1,6 @@
 {
   "name": "island-atlas",
-  "version": "0.8.5+ui.1",
+  "version": "0.8.5+ui.2",
   "private": true,
   "type": "module",
   "scripts": {

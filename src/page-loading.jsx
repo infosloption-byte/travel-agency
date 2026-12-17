@@ -1,0 +1,3 @@
+/** @jsx atlasElement */
+import React from "react";import {Compass} from "lucide-react";import {atlasElement} from "./i18n.js";
+export function PageLoading(){return <div className="atlas-route-loading" role="status" aria-live="polite"><div className="route-load-brand"><Compass size={24}/><span>Loading page…</span><span className="atlas-loading-spinner" aria-hidden="true"/></div><div className="route-load-skeleton" aria-hidden="true"><span className="skeleton-heading"/><span className="skeleton-subheading"/><div className="skeleton-cards">{[1,2,3,4].map(i=><div key={i}><span/><span/><span/></div>)}</div></div></div>}
