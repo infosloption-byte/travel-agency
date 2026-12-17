@@ -62,3 +62,6 @@ Hotel detail includes room types, explicit occupancy/quantity, four meal plans, 
 
 ### v0.8.5 — advanced transportation
 Six configurable categories and rental modes, vehicle specification/gallery, passenger/luggage/child seat limits, optional preferred driver, stops and indicative distance estimates, manual total mileage, USD itemized rates, sample stock/blocked dates, comparison and category filters, admin vehicle configuration. Advanced cart lines carry details to checkout, quotes, account/admin and PDF vouchers. Legacy transport lines keep prior pricing. Stock checks conservatively count explicit selections per day (including return interval); no actual fleet holds, no live routing or payments. Vehicle images are illustrations or admin uploads, not verified fleet photos. Frontend-only.
+
+### v0.8.5+ui.1 (frontend UI refinement)
+Hotel/vehicle comparison moves to a non-modal right-hand drawer with compact/maximized/minimized states and intact selections. Header notifications open a modal right-side drawer using shared notification history/preferences/read state; signed-out visitors see a sign-in prompt. Account icon opens a responsive dropdown with traveler links and demo sign-in/sign-out. Fixed a pre-existing global search reference to undefined catalog comparison state. No backend or supplier changes.

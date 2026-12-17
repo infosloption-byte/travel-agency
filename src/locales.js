@@ -1,3 +1,4 @@
+import {panelRows} from "./panel-translations.js";
 import {transportRows} from "./transport-translations.js";
 import {accommodationRows} from "./accommodation-translations.js";
 import {readinessRows} from "./readiness-translations.js";
@@ -956,5 +957,5 @@ A hill-country railway town surrounded by tea estates and reservoirs.|Eine Eisen
 The expansion of tea plantations and the railway shaped the town and surrounding communities.|Die Ausbreitung von Teeplantagen und Eisenbahn prägte Stadt und umliegende Gemeinden.|L’expansion des plantations de thé et du chemin de fer a façonné la ville et les communautés voisines.|Расширение чайных плантаций и железной дороги сформировало город и окрестные общины.
 Explore tea landscapes and use the town as a base for nearby mountain journeys.|Erkunden Sie Teelandschaften und nutzen Sie die Stadt als Ausgangspunkt für Bergtouren.|Découvrez les paysages de théiers et utilisez la ville comme base pour les excursions en montagne.|Исследуйте чайные пейзажи и используйте город как базу для горных поездок.
 Check mountain weather and transport conditions before longer excursions.|Prüfen Sie Bergwetter und Verkehrsbedingungen vor längeren Ausflügen.|Vérifiez la météo en montagne et les conditions de transport avant les longues excursions.|Проверяйте погоду в горах и транспортные условия перед длительными экскурсиями.
-`.trim().split("\n").map(r=>r.split("|")).concat(attractionTranslationRows,attractionDetailRows,storyRows,practicalRows,seoRows,readinessRows,accommodationRows,transportRows);
+`.trim().split("\n").map(r=>r.split("|")).concat(attractionTranslationRows,attractionDetailRows,storyRows,practicalRows,seoRows,readinessRows,accommodationRows,transportRows,panelRows);
 export const dictionaries=Object.fromEntries(["de","fr","ru"].map((l,i)=>[l,Object.fromEntries(rows.map(r=>[r[0],r[i+1]]))]));
