@@ -1,4 +1,5 @@
 export const panelRows=[
+  ["Cart","Warenkorb","Panier","Корзина"],
   ["Notification","Benachrichtigung","Notification","Уведомление"],
   [
     "Minimize comparison",
