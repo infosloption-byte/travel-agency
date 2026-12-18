@@ -1,0 +1,4 @@
+import test from "node:test";import assert from "node:assert/strict";import {smartDefaults,smartErrors,normalizeSmart} from "./smart-preferences.js";
+test("duration and dates validated",()=>{assert.equal(smartErrors(smartDefaults,0).length,0);assert.ok(smartErrors({...smartDefaults,days:22},0).length);assert.ok(smartErrors({...smartDefaults,start:"2020-01-01"},0,"2026-12-18").length)});
+test("group capacity validated",()=>{assert.ok(smartErrors({...smartDefaults,adults:8,children:2},1).length);assert.equal(smartErrors({...smartDefaults,adults:2,children:2},1).length,0)});
+test("budget positive and normalization preserves choices",()=>{assert.ok(smartErrors({...smartDefaults,budget:0},4).length);const p=normalizeSmart({...smartDefaults,adults:"2",children:"1",interests:["Beaches","Beaches"],food:["Vegan"]});assert.equal(p.travelers,3);assert.deepEqual(p.interests,["Beaches"]);assert.deepEqual(p.food,["Vegan"])});
