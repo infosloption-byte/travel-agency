@@ -1,4 +1,5 @@
 export const panelRows=[
+  ["Notification","Benachrichtigung","Notification","Уведомление"],
   [
     "Minimize comparison",
     "Vergleich minimieren",
